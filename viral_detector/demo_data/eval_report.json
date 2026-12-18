@@ -1,0 +1,107 @@
+{
+  "warnings": [
+    "98% of moments have a chat score pinned at 1.0 (detector.z_cap), so the live 'score' cannot tell them apart. Consider raising detector.z_cap (e.g. 15)."
+  ],
+  "n_moments": 52,
+  "n_clips": 63,
+  "n_clip_moments": 24,
+  "n_sessions": 1,
+  "chat_saturated_share": 0.98,
+  "exact_share": 0.75,
+  "hit_rate": 0.462,
+  "precision_at_k": {
+    "5": 1.0,
+    "10": 0.9,
+    "20": 0.85
+  },
+  "lift_at_k": {
+    "5": 2.17,
+    "10": 1.95,
+    "20": 1.84
+  },
+  "average_precision": 0.885,
+  "average_precision_leaky_with_clips": 0.461,
+  "recall_any": {
+    "clip_moments": 24,
+    "covered": 24,
+    "rate": 1.0
+  },
+  "recall_2plus_clips": {
+    "clip_moments": 22,
+    "covered": 22,
+    "rate": 1.0
+  },
+  "ablation": [
+    {
+      "variant": "chat_only",
+      "AP": 0.461,
+      "P@10": 0.5
+    },
+    {
+      "variant": "chat+audio",
+      "AP": 0.718,
+      "P@10": 0.8
+    },
+    {
+      "variant": "chat+speech",
+      "AP": 0.785,
+      "P@10": 0.9
+    },
+    {
+      "variant": "chat+visual",
+      "AP": 0.658,
+      "P@10": 0.8
+    },
+    {
+      "variant": "chat+events",
+      "AP": 0.461,
+      "P@10": 0.5
+    },
+    {
+      "variant": "chat+viewer",
+      "AP": 0.471,
+      "P@10": 0.4
+    },
+    {
+      "variant": "all_signals",
+      "AP": 0.885,
+      "P@10": 0.9
+    },
+    {
+      "variant": "all-audio",
+      "AP": 0.766,
+      "P@10": 0.8
+    },
+    {
+      "variant": "all-speech",
+      "AP": 0.856,
+      "P@10": 0.9
+    },
+    {
+      "variant": "all-visual",
+      "AP": 0.797,
+      "P@10": 0.8
+    },
+    {
+      "variant": "all-events",
+      "AP": 0.885,
+      "P@10": 0.9
+    },
+    {
+      "variant": "all-viewer",
+      "AP": 0.905,
+      "P@10": 1.0
+    }
+  ],
+  "timing": {
+    "pairs": 16,
+    "from": "exact vod_offset",
+    "median_our_length_s": 53.0,
+    "median_viewer_clip_s": 30.0,
+    "median_coverage_of_viewer_clip": 1.0,
+    "share_fully_covered": 0.94,
+    "viewer_clip_starts_before_trigger_s_median": 11.0,
+    "pre_roll_for_80pct": 12,
+    "post_roll_after_chat_decay_for_80pct": 0
+  }
+}

@@ -1,0 +1,226 @@
+# ---------------- Viral Moment Detector : Phase 1 config ----------------
+# Everything tunable lives here. Times are in seconds unless noted.
+
+paths:
+  data_dir: data
+  moments_file: moments.jsonl     # <- your downloader reads this file
+  db_file: metrics.sqlite         # raw metrics + chat log (for training later)
+  log_file: detector.log          # structured JSON-lines log
+
+clock:
+  # If you know when the stream started (UTC), put it here (or use --stream-start).
+  # Then all output times are "seconds since stream start" = VOD time.
+  # If null, times are "seconds since you started this program" (Phase 2 will
+  # fetch the real start time from the Twitch Helix API automatically).
+  stream_start_utc: null          # e.g. "2026-12-05T10:30:00Z"
+
+chat:
+  window_s: 10                    # sliding window length for features
+  min_ratio_msgs: 3               # ratio features need at least this many msgs in window
+  log_raw_chat: true              # store every chat message in SQLite
+  fetch_third_party_emotes: true  # 7TV / BTTV / FFZ
+  stale_timeout_s: 420            # reconnect if no data at all for this long
+
+baseline:
+  warmup_s: 300                   # no detection during warm-up (use 600 for big streams)
+  rolling_window_s: 900           # baseline = last 15 minutes
+  min_samples: 60                 # need this many samples before z-scores are trusted
+  winsor_k: 4.0                   # spikes are clipped to median + k*scale before entering baseline
+  rel_floor: 0.25                 # scale is at least 25% of the median (avoids tiny-MAD blowups)
+
+# Features that feed the virality score. abs_floor = smallest "scale" allowed.
+features:
+  msg_rate:      {weight: 0.40, abs_floor: 0.30}   # messages / second
+  emote_density: {weight: 0.20, abs_floor: 0.05}   # emote tokens / all tokens
+  chatter_rate:  {weight: 0.20, abs_floor: 0.20}   # unique chatters / second
+  repeat_ratio:  {weight: 0.10, abs_floor: 0.05}   # share of msgs that are duplicates (copypasta)
+  caps_ratio:    {weight: 0.10, abs_floor: 0.05}   # share of ALL-CAPS msgs
+
+detector:
+  mode: score_and_signals         # or "signals_only" (just count independent signals)
+  primary_feature: msg_rate       # starts an event
+  z_threshold: 3.0                # primary z needed to start an event
+  min_duration_s: 3               # ...for this many seconds in a row
+  min_window_msgs: 8              # ignore "spikes" made of fewer messages than this
+  secondary_z: 2.0                # a feature counts as an "agreeing signal" above this
+  min_signals: 2                  # need >= N agreeing signals (primary counts as one)
+  score_threshold: 0.30           # weighted score (0..1) needed
+  z_cap: 8.0                      # z-scores are capped here before weighting
+  decay_z: 1.0                    # event ends when primary z < this ...
+  decay_hold_s: 5                 # ... for this many seconds
+  max_event_s: 120                # safety limit
+  cooldown_s: 60                  # refractory period after a flagged moment
+
+timing:
+  chat_lag_s: 6.0                 # assumed delay: on-screen event -> chat peak (3-15 s, typical 5-7)
+  pre_roll_s: 15.0                # clip starts this long before the trigger
+  post_roll_s: 5.0                # clip ends this long after chat decay
+  min_clip_len_s: 20.0
+
+labels:
+  gift_surge: 5                   # >= this many gifted subs in a window -> "sub-surge"
+  bits_surge: 500                 # >= this many bits in a window -> "sub-surge"
+
+# ---------------- Phase 2 ----------------
+twitch:
+  # Free credentials from https://dev.twitch.tv/console  (see README).
+  # Preferred: set env vars TWITCH_CLIENT_ID and TWITCH_CLIENT_SECRET instead of writing them here.
+  client_id: null
+  client_secret: null
+  stream_poll_s: 60               # Get Streams: viewers, start time, title, game
+  clip_poll_s: 45                 # Get Clips
+  clip_lookback_s: 600            # re-read clips from the last 10 min (catches late ones + fills vod_offset)
+
+viewers:
+  min_samples: 8                  # viewer-delta samples needed before z-scores count
+  abs_floor: 0.003                # smallest scale for fractional viewer change per minute
+
+fusion:
+  clip_wait_s: 60                 # hold each moment this long so clip polling can confirm it
+  clip_match_after_s: 90          # clips created up to this long after the chat decay count
+  viewer_z: 2.0                   # viewer-delta z needed for the viewer bonus
+  confidence_bonus_share: 0.5     # confidence rises by this fraction of the total bonus
+  bonus:                          # added to the chat score (final score is capped at 1.0)
+    clip_each: 0.08               # per matching viewer clip ...
+    clip_max: 0.24                # ... up to this much
+    gift_surge: 0.08
+    bits_surge: 0.05
+    raid: 0.08
+    viewer: 0.08
+    audio_lead: 0.15              # loud audio spike BEFORE the chat burst, inside the lag window
+    audio_kind: 0.05              # extra if that spike was silence->burst or scream-like
+    audio_isolated: 0.04          # audio spike near the chat burst but outside the lag window
+    speech: 0.10                  # surprise words / punchline said around the moment (scaled by hits)
+    visual_lead: 0.10             # big on-screen change shortly BEFORE the chat burst
+    ocr: 0.10                     # on-screen text (VICTORY, ELIMINATED ...) around the moment, scaled by weight
+  require_lag_pattern: false      # true = only keep moments that have an audio lead (when audio is running)
+
+# ---------------- Phase 3 ----------------
+audio:
+  enabled: true
+  streamlink_path: null           # null = find on PATH
+  ffmpeg_path: null
+  streamlink_args: ["--twitch-low-latency"]   # lower delay = audio and chat line up better
+  stream_quality: "audio_only,worst"          # audio-only stream if the channel has one
+  sample_rate: 16000
+  startup_skip_s: 12              # ignore the first seconds (stream start-up burst)
+  capture_delay_s: 6.0            # how far behind live OUR audio is (streamlink buffering); trigger times subtract it
+  restart_wait_s: 30              # wait before reconnecting after the stream ends / drops
+  features:                       # smallest "scale" per feature (dB for loudness)
+    db:       {abs_floor: 1.5}
+    db_peak:  {abs_floor: 2.0}
+    hf_ratio: {abs_floor: 0.03}
+  spike:
+    z_threshold: 3.0              # loudness z needed to start a spike
+    peak_weight: 0.7              # z_audio = max(z_db, peak_weight * z_db_peak)
+    min_duration_s: 1
+    end_z: 1.0
+    max_duration_s: 12            # longer = music/game audio, not a reaction
+    silence_z: -1.5               # quiet just before the spike => "silence_burst"
+    silence_lookback_s: 4
+    hf_z: 1.5                     # high-frequency energy z => "scream_like"
+
+lag:                              # audio spike -> chat peak
+  min_s: 1.0                      # pattern window: chat peak must come this long ...
+  max_s: 18.0                     # ... to this long after the audio peak (arrival clocks)
+  estimate_every_s: 60
+  history_s: 600
+  min_audio_s: 200                # need this much audio history before estimating
+  max_search_s: 25
+  min_corr: 0.10
+  ewma: 0.3
+
+# ---------------- Phase 4 : speech ----------------
+speech:
+  enabled: true                   # needs audio.enabled; first run downloads the Whisper model
+  model: "base.en"                # tiny.en (fastest) | base.en | small.en ; other languages: tiny | base | small
+  language: "en"                  # null = auto-detect (then use a multilingual model, lexicon stays English)
+  device: "cpu"
+  compute_type: "int8"
+  cpu_threads: 4
+  block_s: 8                      # transcribe in blocks of this many seconds
+  overlap_s: 1.5
+  max_backlog_blocks: 3           # if the PC is slower than real time, oldest blocks are dropped
+  min_word_prob: 0.35             # ignore words Whisper is unsure about
+  log_transcript: true            # store transcript text in SQLite (local only)
+  ignore_texts: ["thank you", "thanks for watching", "you", "bye", "thanks"]   # typical hallucinations
+  window_before_s: 20             # speech hits this long before the chat peak count ...
+  window_after_s: 8               # ... and this long after
+  cap: 3.0                        # total hit weight that gives the full speech bonus
+  qa_window_s: 8                  # question -> answer must follow within this
+  swing_delta: 0.9                # VADER sentiment jump between sentences (-1..+1 scale)
+  repeat_min: 3                   # "no no no"
+  rate: {z_threshold: 3.0, abs_floor: 0.5, min_samples: 15}
+  weights: {repeat: 0.6, exclaim: 0.3, swing: 0.6, qa: 1.0, fast_speech: 0.6, laugh: 0.5}
+  lexicon:                        # phrase: weight  (lower case; apostrophes are ignored)
+    "no way": 1.0
+    "oh my god": 1.0
+    "omg": 1.0
+    "what the": 0.8
+    "wtf": 1.0
+    "holy": 0.7
+    "are you kidding": 1.0
+    "are you serious": 0.8
+    "lets go": 0.8
+    "bro": 0.4
+    "dude": 0.3
+    "wow": 0.6
+    "insane": 0.7
+    "crazy": 0.5
+    "unbelievable": 0.8
+    "i cant": 0.6
+    "oh no": 0.6
+    "noo": 0.6
+    "yoo": 0.6
+    "cracked": 0.5
+    "damn": 0.6
+    "shit": 0.6
+    "fuck": 0.6
+    "fucking": 0.4
+    "clip that": 2.0
+    "clip it": 2.0
+
+# ---------------- Phase 4b : visual ----------------
+visual:
+  enabled: true                   # needs audio.enabled's streamlink/ffmpeg. Set false to save bandwidth/CPU.
+  stream_quality: "360p,480p,worst"   # we only need a small picture
+  fps: 2                          # frames analysed per second
+  startup_skip_s: 12
+  capture_delay_s: 6.0            # how far behind live the VIDEO is (can differ from audio.capture_delay_s)
+  features:                       # smallest "scale" per feature
+    motion: {abs_floor: 0.01}     # average pixel change (0..1)
+    cut:    {abs_floor: 0.03}     # share of pixels that changed a lot
+    flash:  {abs_floor: 2.0}      # brightness jump (0..255)
+  spike:
+    z_threshold: 3.5
+    flash_weight: 0.7
+    min_duration_s: 1
+    end_z: 1.0
+    max_duration_s: 15            # constant action is just gameplay, not an event
+  window_before_s: 20             # OCR hits this long before the chat peak count ...
+  window_after_s: 10              # ... and this long after
+  ocr:                            # optional: reads on-screen text. pip install rapidocr-onnxruntime
+    enabled: false
+    every_s: 3                    # OCR one frame every N seconds
+    dedupe_s: 10                  # a banner stays on screen; count it once
+    cap: 2.0                      # total weight that gives the full OCR bonus
+    keywords:                     # phrase: weight (lower case, letters/numbers only)
+      "victory": 1.0
+      "victory royale": 1.5
+      "you win": 1.0
+      "winner": 0.8
+      "champion": 0.8
+      "eliminated": 0.8
+      "you died": 0.6
+      "wasted": 0.8
+      "mission passed": 1.0
+      "game over": 0.6
+      "defeat": 0.5
+      "headshot": 0.7
+      "triple kill": 1.0
+      "quadra kill": 1.2
+      "pentakill": 1.5
+      "ace": 0.8
+      "clutch": 0.8
+      "new record": 0.8
+      "level up": 0.5

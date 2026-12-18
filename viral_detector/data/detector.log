@@ -1,0 +1,551 @@
+{"ts": "2026-12-06T11:15:01", "level": "INFO", "event": "starting", "channel": "jynxzi", "warmup_s": 300}
+{"ts": "2026-12-06T11:15:02", "level": "WARNING", "event": "no_twitch_credentials", "mode": "chat-only (Phase 1 behaviour)"}
+{"ts": "2026-12-06T11:15:05", "level": "INFO", "event": "whisper_loading", "model": "base.en", "note": "first run downloads the model"}
+{"ts": "2026-12-06T11:15:06", "level": "INFO", "event": "audio_started", "url": "https://www.twitch.tv/jynxzi"}
+{"ts": "2026-12-06T11:15:07", "level": "INFO", "event": "video_started", "url": "https://www.twitch.tv/jynxzi"}
+{"ts": "2026-12-06T11:15:08", "level": "INFO", "event": "chat_connected", "channel": "jynxzi"}
+{"ts": "2026-12-06T11:15:08", "level": "INFO", "event": "whisper_ready", "model": "base.en"}
+{"ts": "2026-12-06T11:15:09", "level": "INFO", "event": "emotes_loaded", "source": "bttv_global", "count": 65}
+{"ts": "2026-12-06T11:15:10", "level": "WARNING", "event": "emotes_failed", "source": "bttv_channel", "error": "Client error '404 Not Found' for url 'https://api.betterttv.net/3/cached/users/twitch/411377640'\nFor"}
+{"ts": "2026-12-06T11:15:10", "level": "INFO", "event": "emotes_loaded", "source": "ffz_global", "count": 23}
+{"ts": "2026-12-06T11:15:10", "level": "WARNING", "event": "emotes_failed", "source": "ffz_channel", "error": "Client error '404 Not Found' for url 'https://api.frankerfacez.com/v1/room/id/411377640'\nFor more in"}
+{"ts": "2026-12-06T11:15:11", "level": "INFO", "event": "emotes_loaded", "source": "7tv_global", "count": 45}
+{"ts": "2026-12-06T11:15:12", "level": "INFO", "event": "emotes_loaded", "source": "7tv_channel", "count": 692}
+{"ts": "2026-12-06T11:15:12", "level": "INFO", "event": "emote_vocab_ready", "size": 817}
+{"ts": "2026-12-06T11:15:32", "level": "INFO", "event": "status", "t_s": 30, "state": "WARMUP", "msg_rate": 1.5, "chat_z": 0.0, "clips_seen": 0, "audio_z": 0.0, "lag_est_s": null, "moments": 0}
+{"ts": "2026-12-06T11:15:44", "level": "WARNING", "event": "transcriber_slow", "proc_s": 9.5, "block_s": 8.0, "hint": "use model tiny.en or compute_type int8"}
+{"ts": "2026-12-06T11:15:51", "level": "INFO", "event": "speech_event", "t": 44.07, "kind": "repeat", "weight": 0.6, "text": "wait x4"}
+{"ts": "2026-12-06T11:15:51", "level": "INFO", "event": "speech_event", "t": 48.15, "kind": "keyword", "weight": 0.4, "text": "bro"}
+{"ts": "2026-12-06T11:15:56", "level": "INFO", "event": "speech_event", "t": 53.55, "kind": "keyword", "weight": 0.6, "text": "fuck"}
+{"ts": "2026-12-06T11:15:56", "level": "INFO", "event": "speech_event", "t": 55.69, "kind": "sentiment_swing", "weight": 0.6, "text": "-0.5->+0.4"}
+{"ts": "2026-12-06T11:15:56", "level": "INFO", "event": "speech_event", "t": 57.07, "kind": "keyword", "weight": 0.3, "text": "dude"}
+{"ts": "2026-12-06T11:15:56", "level": "INFO", "event": "speech_event", "t": 57.07, "kind": "qa_punchline", "weight": 1.0, "text": "Dude, I'm good."}
+{"ts": "2026-12-06T11:16:03", "level": "INFO", "event": "status", "t_s": 61, "state": "WARMUP", "msg_rate": 4.5, "chat_z": 4.72, "clips_seen": 0, "audio_z": 0.0, "lag_est_s": null, "moments": 0}
+{"ts": "2026-12-06T11:16:11", "level": "INFO", "event": "speech_event", "t": 65.27, "kind": "keyword", "weight": 0.4, "text": "fucking"}
+{"ts": "2026-12-06T11:16:25", "level": "INFO", "event": "speech_event", "t": 79.45, "kind": "keyword", "weight": 0.4, "text": "fucking"}
+{"ts": "2026-12-06T11:16:25", "level": "INFO", "event": "speech_event", "t": 82.57, "kind": "sentiment_swing", "weight": 0.6, "text": "+0.4->-0.6"}
+{"ts": "2026-12-06T11:16:25", "level": "INFO", "event": "speech_event", "t": 84.27, "kind": "keyword", "weight": 0.3, "text": "dude"}
+{"ts": "2026-12-06T11:16:27", "level": "INFO", "event": "notice", "kind": "subs", "count": 1}
+{"ts": "2026-12-06T11:16:29", "level": "INFO", "event": "speech_event", "t": 87.51, "kind": "keyword", "weight": 0.4, "text": "bro"}
+{"ts": "2026-12-06T11:16:34", "level": "INFO", "event": "status", "t_s": 92, "state": "WARMUP", "msg_rate": 1.9, "chat_z": 0.08, "clips_seen": 0, "audio_z": 1.01, "lag_est_s": null, "moments": 0}
+{"ts": "2026-12-06T11:16:39", "level": "INFO", "event": "speech_event", "t": 94.67, "kind": "keyword", "weight": 0.3, "text": "dude"}
+{"ts": "2026-12-06T11:16:39", "level": "INFO", "event": "speech_event", "t": 98.59, "kind": "keyword", "weight": 0.3, "text": "dude"}
+{"ts": "2026-12-06T11:16:39", "level": "INFO", "event": "speech_event", "t": 97.73, "kind": "qa_punchline", "weight": 1.0, "text": "Yeah, this dude, this bastard put me in his back."}
+{"ts": "2026-12-06T11:16:43", "level": "INFO", "event": "notice", "kind": "subs", "count": 1}
+{"ts": "2026-12-06T11:16:51", "level": "INFO", "event": "notice", "kind": "subs", "count": 1}
+{"ts": "2026-12-06T11:17:05", "level": "INFO", "event": "status", "t_s": 123, "state": "WARMUP", "msg_rate": 3.4, "chat_z": 1.8, "clips_seen": 0, "audio_z": 0.76, "lag_est_s": null, "moments": 0}
+{"ts": "2026-12-06T11:17:13", "level": "INFO", "event": "speech_event", "t": 130.97, "kind": "keyword", "weight": 0.8, "text": "what the"}
+{"ts": "2026-12-06T11:17:13", "level": "INFO", "event": "speech_event", "t": 131.13, "kind": "keyword", "weight": 0.6, "text": "fuck"}
+{"ts": "2026-12-06T11:17:16", "level": "INFO", "event": "notice", "kind": "subs", "count": 1}
+{"ts": "2026-12-06T11:17:27", "level": "INFO", "event": "speech_event", "t": 145.32, "kind": "keyword", "weight": 0.4, "text": "fucking"}
+{"ts": "2026-12-06T11:17:32", "level": "INFO", "event": "speech_event", "t": 150.05, "kind": "keyword", "weight": 0.6, "text": "shit"}
+{"ts": "2026-12-06T11:17:36", "level": "INFO", "event": "status", "t_s": 154, "state": "WARMUP", "msg_rate": 0.8, "chat_z": -0.96, "clips_seen": 0, "audio_z": -1.68, "lag_est_s": null, "moments": 0}
+{"ts": "2026-12-06T11:18:06", "level": "INFO", "event": "status", "t_s": 184, "state": "WARMUP", "msg_rate": 3.5, "chat_z": 1.64, "clips_seen": 0, "audio_z": -0.89, "lag_est_s": null, "moments": 0}
+{"ts": "2026-12-06T11:18:10", "level": "INFO", "event": "speech_event", "t": 187.77, "kind": "qa_punchline", "weight": 1.0, "text": "Yes, yes."}
+{"ts": "2026-12-06T11:18:10", "level": "INFO", "event": "speech_event", "t": 189.61, "kind": "keyword", "weight": 0.6, "text": "i cant"}
+{"ts": "2026-12-06T11:18:15", "level": "INFO", "event": "speech_event", "t": 194.77, "kind": "keyword", "weight": 0.3, "text": "dude"}
+{"ts": "2026-12-06T11:18:20", "level": "INFO", "event": "notice", "kind": "subs", "count": 1}
+{"ts": "2026-12-06T11:18:36", "level": "INFO", "event": "status", "t_s": 214, "state": "WARMUP", "msg_rate": 2.8, "chat_z": 0.67, "clips_seen": 0, "audio_z": 0.59, "lag_est_s": null, "moments": 0}
+{"ts": "2026-12-06T11:18:39", "level": "INFO", "event": "speech_event", "t": 216.85, "kind": "keyword", "weight": 0.4, "text": "bro"}
+{"ts": "2026-12-06T11:18:44", "level": "INFO", "event": "speech_event", "t": 220.13, "kind": "keyword", "weight": 0.4, "text": "fucking"}
+{"ts": "2026-12-06T11:18:44", "level": "INFO", "event": "speech_event", "t": 223.85, "kind": "keyword", "weight": 0.4, "text": "fucking"}
+{"ts": "2026-12-06T11:18:44", "level": "INFO", "event": "speech_event", "t": 225.43, "kind": "sentiment_swing", "weight": 0.6, "text": "+0.9->+0.0"}
+{"ts": "2026-12-06T11:18:54", "level": "INFO", "event": "speech_event", "t": 228.07, "kind": "keyword", "weight": 0.4, "text": "fucking"}
+{"ts": "2026-12-06T11:18:58", "level": "INFO", "event": "speech_event", "t": 232.85, "kind": "sentiment_swing", "weight": 0.6, "text": "-0.2->+0.8"}
+{"ts": "2026-12-06T11:19:07", "level": "INFO", "event": "status", "t_s": 245, "state": "WARMUP", "msg_rate": 2.4, "chat_z": 0.29, "clips_seen": 0, "audio_z": 0.53, "lag_est_s": null, "moments": 0}
+{"ts": "2026-12-06T11:19:13", "level": "INFO", "event": "speech_event", "t": 253.03, "kind": "keyword", "weight": 1.0, "text": "oh my god"}
+{"ts": "2026-12-06T11:19:13", "level": "INFO", "event": "speech_event", "t": 253.91, "kind": "keyword", "weight": 0.4, "text": "bro"}
+{"ts": "2026-12-06T11:19:13", "level": "INFO", "event": "speech_event", "t": 250.65, "kind": "keyword", "weight": 0.3, "text": "dude"}
+{"ts": "2026-12-06T11:19:38", "level": "INFO", "event": "status", "t_s": 276, "state": "WARMUP", "msg_rate": 2.8, "chat_z": 0.58, "clips_seen": 0, "audio_z": -1.16, "lag_est_s": null, "moments": 0}
+{"ts": "2026-12-06T11:19:46", "level": "INFO", "event": "speech_event", "t": 283.14, "kind": "keyword", "weight": 0.6, "text": "shit"}
+{"ts": "2026-12-06T11:19:55", "level": "INFO", "event": "speech_event", "t": 294.03, "kind": "exclaim", "weight": 0.3, "text": "god!"}
+{"ts": "2026-12-06T11:20:02", "level": "INFO", "event": "warmup_done", "t_s": 300.0}
+{"ts": "2026-12-06T11:20:08", "level": "INFO", "event": "status", "t_s": 306, "state": "IDLE", "msg_rate": 1.9, "chat_z": -0.22, "clips_seen": 0, "audio_z": -0.76, "lag_est_s": null, "moments": 0}
+{"ts": "2026-12-06T11:20:08", "level": "WARNING", "event": "transcriber_slow", "proc_s": 9.3, "block_s": 8.5, "hint": "use model tiny.en or compute_type int8"}
+{"ts": "2026-12-06T11:20:21", "level": "INFO", "event": "event_start", "t_s": 319.0, "primary_z": 3.26}
+{"ts": "2026-12-06T11:20:21", "level": "WARNING", "event": "transcriber_slow", "proc_s": 7.8, "block_s": 8.5, "hint": "use model tiny.en or compute_type int8"}
+{"ts": "2026-12-06T11:20:21", "level": "INFO", "event": "speech_event", "t": 310.02, "kind": "keyword", "weight": 0.4, "text": "bro"}
+{"ts": "2026-12-06T11:20:38", "level": "INFO", "event": "status", "t_s": 336, "state": "ACTIVE", "msg_rate": 3.1, "chat_z": 0.87, "clips_seen": 0, "audio_z": -0.14, "lag_est_s": null, "moments": 0}
+{"ts": "2026-12-06T11:20:52", "level": "WARNING", "event": "transcriber_slow", "proc_s": 10.2, "block_s": 8.5, "hint": "use model tiny.en or compute_type int8"}
+{"ts": "2026-12-06T11:20:52", "level": "INFO", "event": "speech_event", "t": 343.78, "kind": "keyword", "weight": 0.4, "text": "bro"}
+{"ts": "2026-12-06T11:20:53", "level": "INFO", "event": "speech_event", "t": 350.19, "kind": "keyword", "weight": 0.4, "text": "bro"}
+{"ts": "2026-12-06T11:20:53", "level": "INFO", "event": "speech_event", "t": 348.19, "kind": "sentiment_swing", "weight": 0.6, "text": "+0.5->-0.6"}
+{"ts": "2026-12-06T11:21:00", "level": "INFO", "event": "moment_flagged", "score": 0.366, "n_signals": 4, "maxz": {"msg_rate": 3.26, "emote_density": 2.12, "chatter_rate": 3.51, "repeat_ratio": 1.63, "caps_ratio": 3.34}, "thresholds": {"score": 0.3, "min_signals": 2, "secondary_z": 2.0}, "trigger_time_s": 334.5}
+{"ts": "2026-12-06T11:21:00", "level": "INFO", "event": "moment_final", "trigger_time_s": 334.5, "score": 0.4, "chat_score": 0.37, "bonuses": {"speech": 0.03}, "audio_lead": null}
+{"ts": "2026-12-06T11:21:02", "level": "INFO", "event": "speech_event", "t": 362.57, "kind": "keyword", "weight": 0.3, "text": "dude"}
+{"ts": "2026-12-06T11:21:09", "level": "INFO", "event": "status", "t_s": 367, "state": "IDLE", "msg_rate": 5.7, "chat_z": 2.78, "clips_seen": 0, "audio_z": 0.74, "lag_est_s": null, "moments": 1}
+{"ts": "2026-12-06T11:21:36", "level": "INFO", "event": "notice", "kind": "subs", "count": 1}
+{"ts": "2026-12-06T11:21:39", "level": "INFO", "event": "status", "t_s": 397, "state": "IDLE", "msg_rate": 5.7, "chat_z": 2.78, "clips_seen": 0, "audio_z": 0.04, "lag_est_s": null, "moments": 1}
+{"ts": "2026-12-06T11:21:46", "level": "INFO", "event": "notice", "kind": "subs", "count": 1}
+{"ts": "2026-12-06T11:21:55", "level": "WARNING", "event": "transcriber_slow", "proc_s": 11.0, "block_s": 8.5, "hint": "use model tiny.en or compute_type int8"}
+{"ts": "2026-12-06T11:21:55", "level": "INFO", "event": "speech_event", "t": 408.2, "kind": "exclaim", "weight": 0.3, "text": "no, no!"}
+{"ts": "2026-12-06T11:21:56", "level": "INFO", "event": "speech_event", "t": 408.47, "kind": "exclaim", "weight": 0.3, "text": "no, no!"}
+{"ts": "2026-12-06T11:21:56", "level": "INFO", "event": "speech_event", "t": 410.27, "kind": "keyword", "weight": 1.0, "text": "oh my god"}
+{"ts": "2026-12-06T11:21:56", "level": "INFO", "event": "speech_event", "t": 410.27, "kind": "exclaim", "weight": 0.3, "text": "Oh my god, your pants are gone!"}
+{"ts": "2026-12-06T11:21:56", "level": "INFO", "event": "speech_event", "t": 412.43, "kind": "exclaim", "weight": 0.3, "text": "They're gone!"}
+{"ts": "2026-12-06T11:21:56", "level": "INFO", "event": "speech_event", "t": 413.37, "kind": "exclaim", "weight": 0.3, "text": "Eww!"}
+{"ts": "2026-12-06T11:21:56", "level": "INFO", "event": "speech_event", "t": 413.99, "kind": "exclaim", "weight": 0.3, "text": "No!"}
+{"ts": "2026-12-06T11:21:57", "level": "INFO", "event": "event_start", "t_s": 415.0, "primary_z": 5.32}
+{"ts": "2026-12-06T11:22:07", "level": "INFO", "event": "lag_estimate", "best_lag_s": 2, "corr": 0.221, "smoothed_s": 2}
+{"ts": "2026-12-06T11:22:10", "level": "INFO", "event": "status", "t_s": 428, "state": "ACTIVE", "msg_rate": 6.3, "chat_z": 2.5, "clips_seen": 0, "audio_z": 0.48, "lag_est_s": 2, "moments": 1}
+{"ts": "2026-12-06T11:22:17", "level": "WARNING", "event": "transcriber_slow", "proc_s": 19.1, "block_s": 8.5, "hint": "use model tiny.en or compute_type int8"}
+{"ts": "2026-12-06T11:22:17", "level": "INFO", "event": "speech_event", "t": 417.78, "kind": "keyword", "weight": 1.0, "text": "oh my god"}
+{"ts": "2026-12-06T11:22:20", "level": "INFO", "event": "moment_flagged", "score": 0.504, "n_signals": 3, "maxz": {"msg_rate": 6.07, "emote_density": 1.23, "chatter_rate": 5.06, "repeat_ratio": 0.83, "caps_ratio": 2.65}, "thresholds": {"score": 0.3, "min_signals": 2, "secondary_z": 2.0}, "trigger_time_s": 405.5}
+{"ts": "2026-12-06T11:22:20", "level": "INFO", "event": "moment_final", "trigger_time_s": 402.2, "score": 0.6, "chat_score": 0.5, "bonuses": {"speech": 0.1}, "audio_lead": null}
+{"ts": "2026-12-06T11:22:20", "level": "INFO", "event": "speech_event", "t": 430.45, "kind": "keyword", "weight": 1.0, "text": "oh my god"}
+{"ts": "2026-12-06T11:22:41", "level": "INFO", "event": "status", "t_s": 459, "state": "IDLE", "msg_rate": 2.8, "chat_z": 0.13, "clips_seen": 0, "audio_z": -0.22, "lag_est_s": 2, "moments": 2}
+{"ts": "2026-12-06T11:22:45", "level": "INFO", "event": "notice", "kind": "subs", "count": 1}
+{"ts": "2026-12-06T11:22:47", "level": "INFO", "event": "speech_event", "t": 467.66, "kind": "qa_punchline", "weight": 1.0, "text": "Did he die?"}
+{"ts": "2026-12-06T11:23:07", "level": "INFO", "event": "lag_estimate", "best_lag_s": 2, "corr": 0.218, "smoothed_s": 2.0}
+{"ts": "2026-12-06T11:23:11", "level": "INFO", "event": "status", "t_s": 489, "state": "IDLE", "msg_rate": 1.6, "chat_z": -0.75, "clips_seen": 0, "audio_z": 1.14, "lag_est_s": 2.0, "moments": 2}
+{"ts": "2026-12-06T11:23:15", "level": "WARNING", "event": "transcriber_slow", "proc_s": 13.9, "block_s": 8.5, "hint": "use model tiny.en or compute_type int8"}
+{"ts": "2026-12-06T11:23:15", "level": "INFO", "event": "speech_event", "t": 481.26, "kind": "fast_speech", "weight": 0.6, "text": "4.2 words/s"}
+{"ts": "2026-12-06T11:23:28", "level": "WARNING", "event": "transcriber_slow", "proc_s": 13.6, "block_s": 8.5, "hint": "use model tiny.en or compute_type int8"}
+{"ts": "2026-12-06T11:23:31", "level": "INFO", "event": "speech_event", "t": 503.95, "kind": "sentiment_swing", "weight": 0.6, "text": "-0.6->+0.4"}
+{"ts": "2026-12-06T11:23:33", "level": "INFO", "event": "speech_event", "t": 508.81, "kind": "keyword", "weight": 0.4, "text": "fucking"}
+{"ts": "2026-12-06T11:23:42", "level": "INFO", "event": "status", "t_s": 520, "state": "IDLE", "msg_rate": 1.7, "chat_z": -0.6, "clips_seen": 0, "audio_z": -0.71, "lag_est_s": 2.0, "moments": 2}
+{"ts": "2026-12-06T11:23:44", "level": "WARNING", "event": "transcriber_slow", "proc_s": 9.2, "block_s": 8.5, "hint": "use model tiny.en or compute_type int8"}
+{"ts": "2026-12-06T11:23:47", "level": "INFO", "event": "speech_event", "t": 520.79, "kind": "qa_punchline", "weight": 1.0, "text": "super"}
+{"ts": "2026-12-06T11:23:50", "level": "INFO", "event": "speech_event", "t": 533.57, "kind": "keyword", "weight": 0.6, "text": "oh no"}
+{"ts": "2026-12-06T11:23:54", "level": "INFO", "event": "notice", "kind": "subs", "count": 1}
+{"ts": "2026-12-06T11:23:55", "level": "INFO", "event": "notice", "kind": "subs", "count": 1}
+{"ts": "2026-12-06T11:24:08", "level": "INFO", "event": "lag_estimate", "best_lag_s": 2, "corr": 0.213, "smoothed_s": 2.0}
+{"ts": "2026-12-06T11:24:12", "level": "INFO", "event": "status", "t_s": 550, "state": "IDLE", "msg_rate": 2.1, "chat_z": -0.25, "clips_seen": 0, "audio_z": -0.28, "lag_est_s": 2.0, "moments": 2}
+{"ts": "2026-12-06T11:24:14", "level": "INFO", "event": "speech_event", "t": 549.51, "kind": "keyword", "weight": 0.3, "text": "dude"}
+{"ts": "2026-12-06T11:24:33", "level": "INFO", "event": "speech_event", "t": 573.15, "kind": "keyword", "weight": 0.6, "text": "shit"}
+{"ts": "2026-12-06T11:24:33", "level": "INFO", "event": "speech_event", "t": 573.97, "kind": "keyword", "weight": 0.4, "text": "bro"}
+{"ts": "2026-12-06T11:24:33", "level": "INFO", "event": "speech_event", "t": 572.89, "kind": "sentiment_swing", "weight": 0.6, "text": "+0.4->-0.6"}
+{"ts": "2026-12-06T11:24:38", "level": "INFO", "event": "event_start", "t_s": 576.0, "primary_z": 3.2}
+{"ts": "2026-12-06T11:24:42", "level": "INFO", "event": "status", "t_s": 580, "state": "ACTIVE", "msg_rate": 6.2, "chat_z": 3.2, "clips_seen": 0, "audio_z": 0.17, "lag_est_s": 2.0, "moments": 2}
+{"ts": "2026-12-06T11:24:55", "level": "INFO", "event": "notice", "kind": "subs", "count": 1}
+{"ts": "2026-12-06T11:24:57", "level": "INFO", "event": "moment_flagged", "score": 0.413, "n_signals": 4, "maxz": {"msg_rate": 3.96, "emote_density": 3.8, "chatter_rate": 3.37, "repeat_ratio": 2.72, "caps_ratio": 0.17}, "thresholds": {"score": 0.3, "min_signals": 2, "secondary_z": 2.0}, "trigger_time_s": 573.5}
+{"ts": "2026-12-06T11:24:57", "level": "INFO", "event": "moment_final", "trigger_time_s": 567.15, "score": 0.47, "chat_score": 0.41, "bonuses": {"speech": 0.05}, "audio_lead": null}
+{"ts": "2026-12-06T11:25:08", "level": "INFO", "event": "speech_event", "t": 609.04, "kind": "keyword", "weight": 0.6, "text": "shit"}
+{"ts": "2026-12-06T11:25:09", "level": "INFO", "event": "lag_estimate", "best_lag_s": 2, "corr": 0.168, "smoothed_s": 2.0}
+{"ts": "2026-12-06T11:25:13", "level": "INFO", "event": "status", "t_s": 611, "state": "IDLE", "msg_rate": 1.5, "chat_z": -0.76, "clips_seen": 0, "audio_z": -3.37, "lag_est_s": 2.0, "moments": 3}
+{"ts": "2026-12-06T11:25:23", "level": "INFO", "event": "notice", "kind": "subs", "count": 1}
+{"ts": "2026-12-06T11:25:32", "level": "INFO", "event": "notice", "kind": "subs", "count": 1}
+{"ts": "2026-12-06T11:25:43", "level": "INFO", "event": "status", "t_s": 641, "state": "IDLE", "msg_rate": 1.2, "chat_z": -0.9, "clips_seen": 0, "audio_z": 1.08, "lag_est_s": 2.0, "moments": 3}
+{"ts": "2026-12-06T11:25:46", "level": "INFO", "event": "speech_event", "t": 642.13, "kind": "keyword", "weight": 0.4, "text": "bro"}
+{"ts": "2026-12-06T11:26:08", "level": "WARNING", "event": "transcriber_slow", "proc_s": 13.8, "block_s": 8.5, "hint": "use model tiny.en or compute_type int8"}
+{"ts": "2026-12-06T11:26:10", "level": "INFO", "event": "lag_estimate", "best_lag_s": 2, "corr": 0.123, "smoothed_s": 2.0}
+{"ts": "2026-12-06T11:26:12", "level": "INFO", "event": "speech_event", "t": 668.07, "kind": "repeat", "weight": 0.6, "text": "guys x8"}
+{"ts": "2026-12-06T11:26:14", "level": "INFO", "event": "status", "t_s": 672, "state": "IDLE", "msg_rate": 3.0, "chat_z": 0.51, "clips_seen": 0, "audio_z": 0.28, "lag_est_s": 2.0, "moments": 3}
+{"ts": "2026-12-06T11:26:45", "level": "INFO", "event": "status", "t_s": 703, "state": "IDLE", "msg_rate": 0.9, "chat_z": -1.18, "clips_seen": 0, "audio_z": 0.16, "lag_est_s": 2.0, "moments": 3}
+{"ts": "2026-12-06T11:26:49", "level": "WARNING", "event": "transcriber_slow", "proc_s": 11.4, "block_s": 8.5, "hint": "use model tiny.en or compute_type int8"}
+{"ts": "2026-12-06T11:27:02", "level": "INFO", "event": "speech_event", "t": 722.35, "kind": "keyword", "weight": 1.0, "text": "oh my god"}
+{"ts": "2026-12-06T11:27:02", "level": "INFO", "event": "speech_event", "t": 722.89, "kind": "keyword", "weight": 0.8, "text": "what the"}
+{"ts": "2026-12-06T11:27:02", "level": "INFO", "event": "speech_event", "t": 721.83, "kind": "keyword", "weight": 0.4, "text": "bro"}
+{"ts": "2026-12-06T11:27:07", "level": "INFO", "event": "speech_event", "t": 730.05, "kind": "keyword", "weight": 0.4, "text": "fucking"}
+{"ts": "2026-12-06T11:27:14", "level": "INFO", "event": "speech_event", "t": 733.53, "kind": "keyword", "weight": 0.8, "text": "what the"}
+{"ts": "2026-12-06T11:27:14", "level": "INFO", "event": "speech_event", "t": 733.77, "kind": "keyword", "weight": 0.6, "text": "fuck"}
+{"ts": "2026-12-06T11:27:14", "level": "INFO", "event": "speech_event", "t": 734.37, "kind": "sentiment_swing", "weight": 0.6, "text": "-0.5->+0.4"}
+{"ts": "2026-12-06T11:27:15", "level": "INFO", "event": "status", "t_s": 733, "state": "IDLE", "msg_rate": 1.5, "chat_z": -0.67, "clips_seen": 0, "audio_z": -0.38, "lag_est_s": 2.0, "moments": 3}
+{"ts": "2026-12-06T11:27:27", "level": "INFO", "event": "speech_event", "t": 744.51, "kind": "keyword", "weight": 0.4, "text": "bro"}
+{"ts": "2026-12-06T11:27:27", "level": "INFO", "event": "speech_event", "t": 744.51, "kind": "qa_punchline", "weight": 1.0, "text": "Bro, I think lobster is so over."}
+{"ts": "2026-12-06T11:27:36", "level": "INFO", "event": "speech_event", "t": 751.12, "kind": "keyword", "weight": 0.6, "text": "fuck"}
+{"ts": "2026-12-06T11:27:36", "level": "INFO", "event": "speech_event", "t": 753.76, "kind": "keyword", "weight": 0.4, "text": "fucking"}
+{"ts": "2026-12-06T11:27:36", "level": "INFO", "event": "speech_event", "t": 753.24, "kind": "qa_punchline", "weight": 1.0, "text": "I'm fucking dirty."}
+{"ts": "2026-12-06T11:27:41", "level": "INFO", "event": "speech_event", "t": 759.76, "kind": "keyword", "weight": 1.0, "text": "oh my god"}
+{"ts": "2026-12-06T11:27:41", "level": "INFO", "event": "speech_event", "t": 761.18, "kind": "keyword", "weight": 0.4, "text": "fucking"}
+{"ts": "2026-12-06T11:27:41", "level": "INFO", "event": "speech_event", "t": 758.18, "kind": "sentiment_swing", "weight": 0.6, "text": "-0.5->+0.5"}
+{"ts": "2026-12-06T11:27:46", "level": "INFO", "event": "status", "t_s": 764, "state": "IDLE", "msg_rate": 2.3, "chat_z": 0.08, "clips_seen": 0, "audio_z": -0.64, "lag_est_s": 2.0, "moments": 3}
+{"ts": "2026-12-06T11:28:05", "level": "WARNING", "event": "transcriber_slow", "proc_s": 10.7, "block_s": 8.5, "hint": "use model tiny.en or compute_type int8"}
+{"ts": "2026-12-06T11:28:10", "level": "INFO", "event": "speech_event", "t": 787.97, "kind": "sentiment_swing", "weight": 0.6, "text": "+0.4->-0.8"}
+{"ts": "2026-12-06T11:28:10", "level": "INFO", "event": "speech_event", "t": 791.37, "kind": "sentiment_swing", "weight": 0.6, "text": "-0.8->+0.2"}
+{"ts": "2026-12-06T11:28:16", "level": "INFO", "event": "status", "t_s": 794, "state": "IDLE", "msg_rate": 2.1, "chat_z": -0.17, "clips_seen": 0, "audio_z": -0.66, "lag_est_s": 2.0, "moments": 3}
+{"ts": "2026-12-06T11:28:32", "level": "WARNING", "event": "transcriber_slow", "proc_s": 14.3, "block_s": 8.5, "hint": "use model tiny.en or compute_type int8"}
+{"ts": "2026-12-06T11:28:32", "level": "INFO", "event": "speech_event", "t": 796.17, "kind": "keyword", "weight": 0.4, "text": "fucking"}
+{"ts": "2026-12-06T11:28:32", "level": "INFO", "event": "speech_event", "t": 799.79, "kind": "keyword", "weight": 0.6, "text": "fuck"}
+{"ts": "2026-12-06T11:28:32", "level": "INFO", "event": "speech_event", "t": 799.79, "kind": "sentiment_swing", "weight": 0.6, "text": "+0.5->-0.5"}
+{"ts": "2026-12-06T11:28:33", "level": "INFO", "event": "speech_event", "t": 805.13, "kind": "exclaim", "weight": 0.3, "text": "a guinea pig!"}
+{"ts": "2026-12-06T11:28:38", "level": "INFO", "event": "speech_event", "t": 819.23, "kind": "keyword", "weight": 0.4, "text": "bro"}
+{"ts": "2026-12-06T11:28:46", "level": "INFO", "event": "status", "t_s": 824, "state": "IDLE", "msg_rate": 1.4, "chat_z": -0.67, "clips_seen": 0, "audio_z": 0.25, "lag_est_s": 2.0, "moments": 3}
+{"ts": "2026-12-06T11:28:59", "level": "INFO", "event": "speech_event", "t": 837.65, "kind": "keyword", "weight": 0.3, "text": "dude"}
+{"ts": "2026-12-06T11:29:07", "level": "INFO", "event": "speech_event", "t": 848.31, "kind": "keyword", "weight": 0.8, "text": "what the"}
+{"ts": "2026-12-06T11:29:07", "level": "INFO", "event": "speech_event", "t": 848.65, "kind": "keyword", "weight": 0.6, "text": "fuck"}
+{"ts": "2026-12-06T11:29:07", "level": "INFO", "event": "speech_event", "t": 847.91, "kind": "qa_punchline", "weight": 1.0, "text": "Oh, what the fuck?"}
+{"ts": "2026-12-06T11:29:12", "level": "INFO", "event": "speech_event", "t": 849.33, "kind": "sentiment_swing", "weight": 0.6, "text": "-0.5->+0.7"}
+{"ts": "2026-12-06T11:29:12", "level": "INFO", "event": "speech_event", "t": 849.33, "kind": "qa_punchline", "weight": 1.0, "text": "Like, I just look at he's laughing."}
+{"ts": "2026-12-06T11:29:17", "level": "INFO", "event": "status", "t_s": 855, "state": "IDLE", "msg_rate": 2.7, "chat_z": 0.42, "clips_seen": 0, "audio_z": -0.24, "lag_est_s": 2.0, "moments": 3}
+{"ts": "2026-12-06T11:29:36", "level": "INFO", "event": "speech_event", "t": 871.67, "kind": "keyword", "weight": 0.3, "text": "dude"}
+{"ts": "2026-12-06T11:29:48", "level": "INFO", "event": "status", "t_s": 886, "state": "IDLE", "msg_rate": 1.4, "chat_z": -0.67, "clips_seen": 0, "audio_z": -0.09, "lag_est_s": 2.0, "moments": 3}
+{"ts": "2026-12-06T11:30:06", "level": "INFO", "event": "notice", "kind": "subs", "count": 1}
+{"ts": "2026-12-06T11:30:10", "level": "INFO", "event": "speech_event", "t": 904.13, "kind": "sentiment_swing", "weight": 0.6, "text": "+0.4->-0.7"}
+{"ts": "2026-12-06T11:30:18", "level": "INFO", "event": "status", "t_s": 916, "state": "IDLE", "msg_rate": 1.7, "chat_z": -0.48, "clips_seen": 0, "audio_z": -0.62, "lag_est_s": 2.0, "moments": 3}
+{"ts": "2026-12-06T11:30:29", "level": "INFO", "event": "speech_event", "t": 918.37, "kind": "keyword", "weight": 0.3, "text": "dude"}
+{"ts": "2026-12-06T11:30:34", "level": "INFO", "event": "speech_event", "t": 932.79, "kind": "keyword", "weight": 0.6, "text": "i cant"}
+{"ts": "2026-12-06T11:30:38", "level": "INFO", "event": "speech_event", "t": 934.36, "kind": "keyword", "weight": 0.4, "text": "bro"}
+{"ts": "2026-12-06T11:30:38", "level": "INFO", "event": "speech_event", "t": 936.12, "kind": "keyword", "weight": 0.3, "text": "dude"}
+{"ts": "2026-12-06T11:30:49", "level": "INFO", "event": "status", "t_s": 947, "state": "IDLE", "msg_rate": 3.4, "chat_z": 1.16, "clips_seen": 0, "audio_z": -0.29, "lag_est_s": 2.0, "moments": 3}
+{"ts": "2026-12-06T11:30:53", "level": "INFO", "event": "speech_event", "t": 950.19, "kind": "keyword", "weight": 0.6, "text": "fuck"}
+{"ts": "2026-12-06T11:30:53", "level": "INFO", "event": "speech_event", "t": 952.03, "kind": "sentiment_swing", "weight": 0.6, "text": "-0.8->+0.3"}
+{"ts": "2026-12-06T11:31:07", "level": "INFO", "event": "speech_event", "t": 964.39, "kind": "keyword", "weight": 0.3, "text": "dude"}
+{"ts": "2026-12-06T11:31:20", "level": "INFO", "event": "status", "t_s": 978, "state": "IDLE", "msg_rate": 1.8, "chat_z": -0.39, "clips_seen": 0, "audio_z": -0.61, "lag_est_s": 2.0, "moments": 3}
+{"ts": "2026-12-06T11:31:24", "level": "WARNING", "event": "transcriber_slow", "proc_s": 8.3, "block_s": 8.5, "hint": "use model tiny.en or compute_type int8"}
+{"ts": "2026-12-06T11:31:32", "level": "INFO", "event": "speech_event", "t": 989.71, "kind": "keyword", "weight": 0.6, "text": "shit"}
+{"ts": "2026-12-06T11:31:44", "level": "INFO", "event": "event_start", "t_s": 1002.0, "primary_z": 3.18}
+{"ts": "2026-12-06T11:31:51", "level": "INFO", "event": "status", "t_s": 1009, "state": "ACTIVE", "msg_rate": 3.6, "chat_z": 1.35, "clips_seen": 0, "audio_z": 0.86, "lag_est_s": 2.0, "moments": 3}
+{"ts": "2026-12-06T11:31:53", "level": "WARNING", "event": "transcriber_slow", "proc_s": 13.2, "block_s": 8.5, "hint": "use model tiny.en or compute_type int8"}
+{"ts": "2026-12-06T11:31:56", "level": "INFO", "event": "event_rejected", "score": 0.294, "n_signals": 2, "maxz": {"msg_rate": 3.37, "emote_density": 1.11, "chatter_rate": 2.59, "repeat_ratio": 1.25, "caps_ratio": 1.38}, "thresholds": {"score": 0.3, "min_signals": 2, "secondary_z": 2.0}}
+{"ts": "2026-12-06T11:31:59", "level": "INFO", "event": "speech_event", "t": 1014.7, "kind": "qa_punchline", "weight": 1.0, "text": "You really love Sonny?"}
+{"ts": "2026-12-06T11:32:04", "level": "INFO", "event": "notice", "kind": "subs", "count": 1}
+{"ts": "2026-12-06T11:32:21", "level": "INFO", "event": "status", "t_s": 1039, "state": "IDLE", "msg_rate": 1.6, "chat_z": -0.58, "clips_seen": 0, "audio_z": 0.91, "lag_est_s": 2.0, "moments": 3}
+{"ts": "2026-12-06T11:32:43", "level": "WARNING", "event": "transcriber_slow", "proc_s": 10.4, "block_s": 8.5, "hint": "use model tiny.en or compute_type int8"}
+{"ts": "2026-12-06T11:32:51", "level": "INFO", "event": "status", "t_s": 1069, "state": "IDLE", "msg_rate": 1.4, "chat_z": -0.77, "clips_seen": 0, "audio_z": -0.32, "lag_est_s": 2.0, "moments": 3}
+{"ts": "2026-12-06T11:33:03", "level": "INFO", "event": "speech_event", "t": 1085.25, "kind": "keyword", "weight": 0.3, "text": "dude"}
+{"ts": "2026-12-06T11:33:18", "level": "WARNING", "event": "transcriber_slow", "proc_s": 7.0, "block_s": 8.5, "hint": "use model tiny.en or compute_type int8"}
+{"ts": "2026-12-06T11:33:18", "level": "INFO", "event": "speech_event", "t": 1087.59, "kind": "repeat", "weight": 0.6, "text": "no x3"}
+{"ts": "2026-12-06T11:33:18", "level": "INFO", "event": "speech_event", "t": 1092.07, "kind": "repeat", "weight": 0.6, "text": "no x3"}
+{"ts": "2026-12-06T11:33:18", "level": "INFO", "event": "speech_event", "t": 1093.27, "kind": "keyword", "weight": 0.8, "text": "what the"}
+{"ts": "2026-12-06T11:33:18", "level": "INFO", "event": "speech_event", "t": 1093.71, "kind": "keyword", "weight": 0.6, "text": "fuck"}
+{"ts": "2026-12-06T11:33:19", "level": "INFO", "event": "speech_event", "t": 1096.93, "kind": "keyword", "weight": 0.6, "text": "fuck"}
+{"ts": "2026-12-06T11:33:19", "level": "INFO", "event": "speech_event", "t": 1094.39, "kind": "qa_punchline", "weight": 1.0, "text": "we know what you did with the geckos loves the fuck that is "}
+{"ts": "2026-12-06T11:33:22", "level": "INFO", "event": "status", "t_s": 1100, "state": "IDLE", "msg_rate": 1.7, "chat_z": -0.45, "clips_seen": 0, "audio_z": 0.14, "lag_est_s": 2.0, "moments": 3}
+{"ts": "2026-12-06T11:33:53", "level": "INFO", "event": "status", "t_s": 1131, "state": "IDLE", "msg_rate": 1.1, "chat_z": -0.96, "clips_seen": 0, "audio_z": -0.06, "lag_est_s": 2.0, "moments": 3}
+{"ts": "2026-12-06T11:34:13", "level": "WARNING", "event": "transcriber_slow", "proc_s": 8.9, "block_s": 8.5, "hint": "use model tiny.en or compute_type int8"}
+{"ts": "2026-12-06T11:34:24", "level": "INFO", "event": "status", "t_s": 1162, "state": "IDLE", "msg_rate": 3.8, "chat_z": 1.64, "clips_seen": 0, "audio_z": 0.0, "lag_est_s": 2.0, "moments": 3}
+{"ts": "2026-12-06T11:34:28", "level": "WARNING", "event": "transcriber_slow", "proc_s": 9.3, "block_s": 8.5, "hint": "use model tiny.en or compute_type int8"}
+{"ts": "2026-12-06T11:34:28", "level": "INFO", "event": "speech_event", "t": 1159.14, "kind": "keyword", "weight": 0.4, "text": "bro"}
+{"ts": "2026-12-06T11:34:28", "level": "INFO", "event": "speech_event", "t": 1157.4, "kind": "keyword", "weight": 0.3, "text": "dude"}
+{"ts": "2026-12-06T11:34:55", "level": "INFO", "event": "status", "t_s": 1193, "state": "IDLE", "msg_rate": 1.5, "chat_z": -0.58, "clips_seen": 0, "audio_z": -1.36, "lag_est_s": 2.0, "moments": 3}
+{"ts": "2026-12-06T11:34:56", "level": "WARNING", "event": "transcriber_slow", "proc_s": 23.1, "block_s": 8.5, "hint": "use model tiny.en or compute_type int8"}
+{"ts": "2026-12-06T11:35:08", "level": "WARNING", "event": "transcriber_slow", "proc_s": 10.1, "block_s": 8.5, "hint": "use model tiny.en or compute_type int8"}
+{"ts": "2026-12-06T11:35:08", "level": "INFO", "event": "speech_event", "t": 1187.75, "kind": "keyword", "weight": 0.6, "text": "fuck"}
+{"ts": "2026-12-06T11:35:08", "level": "INFO", "event": "speech_event", "t": 1187.15, "kind": "repeat", "weight": 0.6, "text": "no x3"}
+{"ts": "2026-12-06T11:35:08", "level": "INFO", "event": "speech_event", "t": 1188.65, "kind": "keyword", "weight": 0.3, "text": "dude"}
+{"ts": "2026-12-06T11:35:08", "level": "INFO", "event": "speech_event", "t": 1188.65, "kind": "sentiment_swing", "weight": 0.6, "text": "-0.5->+0.4"}
+{"ts": "2026-12-06T11:35:10", "level": "INFO", "event": "speech_event", "t": 1205.55, "kind": "keyword", "weight": 0.6, "text": "shit"}
+{"ts": "2026-12-06T11:35:11", "level": "INFO", "event": "speech_event", "t": 1210.61, "kind": "keyword", "weight": 0.6, "text": "damn"}
+{"ts": "2026-12-06T11:35:11", "level": "INFO", "event": "speech_event", "t": 1207.77, "kind": "sentiment_swing", "weight": 0.6, "text": "-0.6->+0.7"}
+{"ts": "2026-12-06T11:35:14", "level": "INFO", "event": "notice", "kind": "subs", "count": 1}
+{"ts": "2026-12-06T11:35:26", "level": "INFO", "event": "status", "t_s": 1224, "state": "IDLE", "msg_rate": 1.1, "chat_z": -0.87, "clips_seen": 0, "audio_z": -1.71, "lag_est_s": 2.0, "moments": 3}
+{"ts": "2026-12-06T11:35:32", "level": "INFO", "event": "speech_event", "t": 1230.29, "kind": "keyword", "weight": 0.6, "text": "shit"}
+{"ts": "2026-12-06T11:35:32", "level": "INFO", "event": "speech_event", "t": 1228.53, "kind": "sentiment_swing", "weight": 0.6, "text": "+0.8->-0.3"}
+{"ts": "2026-12-06T11:35:33", "level": "INFO", "event": "notice", "kind": "subs", "count": 1}
+{"ts": "2026-12-06T11:35:51", "level": "INFO", "event": "speech_event", "t": 1250.41, "kind": "keyword", "weight": 0.4, "text": "fucking"}
+{"ts": "2026-12-06T11:35:51", "level": "INFO", "event": "speech_event", "t": 1254.59, "kind": "keyword", "weight": 0.3, "text": "dude"}
+{"ts": "2026-12-06T11:35:54", "level": "INFO", "event": "notice", "kind": "subs", "count": 1}
+{"ts": "2026-12-06T11:35:56", "level": "INFO", "event": "status", "t_s": 1254, "state": "IDLE", "msg_rate": 1.0, "chat_z": -0.87, "clips_seen": 0, "audio_z": -0.38, "lag_est_s": 2.0, "moments": 3}
+{"ts": "2026-12-06T11:36:13", "level": "INFO", "event": "notice", "kind": "subs", "count": 1}
+{"ts": "2026-12-06T11:36:16", "level": "WARNING", "event": "transcriber_slow", "proc_s": 12.1, "block_s": 8.5, "hint": "use model tiny.en or compute_type int8"}
+{"ts": "2026-12-06T11:36:25", "level": "WARNING", "event": "transcriber_slow", "proc_s": 8.8, "block_s": 8.5, "hint": "use model tiny.en or compute_type int8"}
+{"ts": "2026-12-06T11:36:25", "level": "INFO", "event": "speech_event", "t": 1275.71, "kind": "keyword", "weight": 0.5, "text": "crazy"}
+{"ts": "2026-12-06T11:36:27", "level": "INFO", "event": "status", "t_s": 1285, "state": "IDLE", "msg_rate": 1.0, "chat_z": -0.9, "clips_seen": 0, "audio_z": 0.82, "lag_est_s": 2.0, "moments": 3}
+{"ts": "2026-12-06T11:36:29", "level": "INFO", "event": "notice", "kind": "raids", "count": 1}
+{"ts": "2026-12-06T11:36:34", "level": "INFO", "event": "speech_event", "t": 1295.53, "kind": "keyword", "weight": 0.3, "text": "dude"}
+{"ts": "2026-12-06T11:36:48", "level": "WARNING", "event": "transcriber_slow", "proc_s": 9.9, "block_s": 8.5, "hint": "use model tiny.en or compute_type int8"}
+{"ts": "2026-12-06T11:36:53", "level": "INFO", "event": "notice", "kind": "subs", "count": 1}
+{"ts": "2026-12-06T11:36:57", "level": "WARNING", "event": "transcriber_slow", "proc_s": 9.4, "block_s": 8.5, "hint": "use model tiny.en or compute_type int8"}
+{"ts": "2026-12-06T11:36:58", "level": "INFO", "event": "status", "t_s": 1316, "state": "IDLE", "msg_rate": 1.1, "chat_z": -0.67, "clips_seen": 0, "audio_z": 1.5, "lag_est_s": 2.0, "moments": 3}
+{"ts": "2026-12-06T11:36:58", "level": "INFO", "event": "speech_event", "t": 1315.29, "kind": "keyword", "weight": 0.5, "text": "crazy"}
+{"ts": "2026-12-06T11:36:58", "level": "INFO", "event": "speech_event", "t": 1314.23, "kind": "repeat", "weight": 0.6, "text": "yeah x3"}
+{"ts": "2026-12-06T11:37:08", "level": "INFO", "event": "speech_event", "t": 1326.33, "kind": "keyword", "weight": 0.6, "text": "shit"}
+{"ts": "2026-12-06T11:37:18", "level": "INFO", "event": "speech_event", "t": 1332.97, "kind": "keyword", "weight": 0.4, "text": "fucking"}
+{"ts": "2026-12-06T11:37:29", "level": "INFO", "event": "status", "t_s": 1347, "state": "IDLE", "msg_rate": 2.4, "chat_z": 0.79, "clips_seen": 0, "audio_z": -0.27, "lag_est_s": 2.0, "moments": 3}
+{"ts": "2026-12-06T11:37:47", "level": "WARNING", "event": "transcriber_slow", "proc_s": 11.4, "block_s": 8.5, "hint": "use model tiny.en or compute_type int8"}
+{"ts": "2026-12-06T11:37:47", "level": "INFO", "event": "notice", "kind": "subs", "count": 1}
+{"ts": "2026-12-06T11:37:56", "level": "INFO", "event": "speech_event", "t": 1379.92, "kind": "keyword", "weight": 0.6, "text": "i cant"}
+{"ts": "2026-12-06T11:37:59", "level": "INFO", "event": "status", "t_s": 1377, "state": "IDLE", "msg_rate": 1.6, "chat_z": 0.0, "clips_seen": 0, "audio_z": 0.96, "lag_est_s": 2.0, "moments": 3}
+{"ts": "2026-12-06T11:38:11", "level": "INFO", "event": "speech_event", "t": 1390.29, "kind": "sentiment_swing", "weight": 0.6, "text": "+0.4->-0.6"}
+{"ts": "2026-12-06T11:38:13", "level": "INFO", "event": "notice", "kind": "subs", "count": 1}
+{"ts": "2026-12-06T11:38:17", "level": "INFO", "event": "lag_estimate", "best_lag_s": 10, "corr": 0.119, "smoothed_s": 4.4}
+{"ts": "2026-12-06T11:38:30", "level": "INFO", "event": "status", "t_s": 1408, "state": "IDLE", "msg_rate": 1.5, "chat_z": -0.13, "clips_seen": 0, "audio_z": -0.28, "lag_est_s": 4.4, "moments": 3}
+{"ts": "2026-12-06T11:39:01", "level": "INFO", "event": "status", "t_s": 1439, "state": "IDLE", "msg_rate": 1.4, "chat_z": -0.27, "clips_seen": 0, "audio_z": -2.01, "lag_est_s": 4.4, "moments": 3}
+{"ts": "2026-12-06T11:39:17", "level": "INFO", "event": "lag_estimate", "best_lag_s": 7, "corr": 0.124, "smoothed_s": 5.2}
+{"ts": "2026-12-06T11:39:21", "level": "INFO", "event": "notice", "kind": "subs", "count": 1}
+{"ts": "2026-12-06T11:39:31", "level": "INFO", "event": "status", "t_s": 1469, "state": "IDLE", "msg_rate": 1.8, "chat_z": 0.27, "clips_seen": 0, "audio_z": -0.29, "lag_est_s": 5.2, "moments": 3}
+{"ts": "2026-12-06T11:39:37", "level": "INFO", "event": "speech_event", "t": 1472.39, "kind": "qa_punchline", "weight": 1.0, "text": "they're gonna keep making like new versions of the data? Yea"}
+{"ts": "2026-12-06T11:39:37", "level": "INFO", "event": "speech_event", "t": 1478.03, "kind": "sentiment_swing", "weight": 0.6, "text": "+0.6->-0.4"}
+{"ts": "2026-12-06T11:40:02", "level": "INFO", "event": "status", "t_s": 1500, "state": "IDLE", "msg_rate": 1.1, "chat_z": -0.67, "clips_seen": 0, "audio_z": -0.33, "lag_est_s": 5.2, "moments": 3}
+{"ts": "2026-12-06T11:40:18", "level": "INFO", "event": "lag_estimate", "best_lag_s": 7, "corr": 0.165, "smoothed_s": 5.7}
+{"ts": "2026-12-06T11:40:33", "level": "INFO", "event": "status", "t_s": 1531, "state": "IDLE", "msg_rate": 1.4, "chat_z": -0.27, "clips_seen": 0, "audio_z": -0.27, "lag_est_s": 5.7, "moments": 3}
+{"ts": "2026-12-06T11:40:36", "level": "WARNING", "event": "transcriber_slow", "proc_s": 7.8, "block_s": 8.5, "hint": "use model tiny.en or compute_type int8"}
+{"ts": "2026-12-06T11:40:54", "level": "WARNING", "event": "transcriber_slow", "proc_s": 11.6, "block_s": 8.5, "hint": "use model tiny.en or compute_type int8"}
+{"ts": "2026-12-06T11:40:56", "level": "INFO", "event": "notice", "kind": "subs", "count": 1}
+{"ts": "2026-12-06T11:40:57", "level": "INFO", "event": "notice", "kind": "subs", "count": 1}
+{"ts": "2026-12-06T11:41:03", "level": "INFO", "event": "status", "t_s": 1561, "state": "IDLE", "msg_rate": 2.6, "chat_z": 1.35, "clips_seen": 0, "audio_z": -0.19, "lag_est_s": 5.7, "moments": 3}
+{"ts": "2026-12-06T11:41:08", "level": "INFO", "event": "notice", "kind": "subs", "count": 1}
+{"ts": "2026-12-06T11:41:18", "level": "INFO", "event": "lag_estimate", "best_lag_s": 7, "corr": 0.169, "smoothed_s": 6.1}
+{"ts": "2026-12-06T11:41:33", "level": "INFO", "event": "status", "t_s": 1591, "state": "IDLE", "msg_rate": 2.5, "chat_z": 1.21, "clips_seen": 0, "audio_z": -0.56, "lag_est_s": 6.1, "moments": 3}
+{"ts": "2026-12-06T11:41:52", "level": "WARNING", "event": "transcriber_slow", "proc_s": 15.7, "block_s": 8.5, "hint": "use model tiny.en or compute_type int8"}
+{"ts": "2026-12-06T11:41:57", "level": "INFO", "event": "speech_event", "t": 1598.46, "kind": "keyword", "weight": 0.4, "text": "bro"}
+{"ts": "2026-12-06T11:41:57", "level": "INFO", "event": "speech_event", "t": 1603.52, "kind": "keyword", "weight": 0.3, "text": "dude"}
+{"ts": "2026-12-06T11:42:04", "level": "INFO", "event": "status", "t_s": 1622, "state": "IDLE", "msg_rate": 1.2, "chat_z": -0.54, "clips_seen": 0, "audio_z": -0.53, "lag_est_s": 6.1, "moments": 3}
+{"ts": "2026-12-06T11:42:06", "level": "INFO", "event": "notice", "kind": "subs", "count": 1}
+{"ts": "2026-12-06T11:42:06", "level": "WARNING", "event": "transcriber_slow", "proc_s": 9.1, "block_s": 8.5, "hint": "use model tiny.en or compute_type int8"}
+{"ts": "2026-12-06T11:42:08", "level": "INFO", "event": "speech_event", "t": 1616.19, "kind": "sentiment_swing", "weight": 0.6, "text": "-0.5->+0.4"}
+{"ts": "2026-12-06T11:42:18", "level": "INFO", "event": "lag_estimate", "best_lag_s": 7, "corr": 0.159, "smoothed_s": 6.4}
+{"ts": "2026-12-06T11:42:28", "level": "WARNING", "event": "transcriber_slow", "proc_s": 18.5, "block_s": 8.5, "hint": "use model tiny.en or compute_type int8"}
+{"ts": "2026-12-06T11:42:28", "level": "INFO", "event": "speech_event", "t": 1632.93, "kind": "keyword", "weight": 0.6, "text": "shit"}
+{"ts": "2026-12-06T11:42:28", "level": "INFO", "event": "speech_event", "t": 1632.49, "kind": "sentiment_swing", "weight": 0.6, "text": "+0.4->-0.6"}
+{"ts": "2026-12-06T11:42:34", "level": "INFO", "event": "status", "t_s": 1652, "state": "IDLE", "msg_rate": 1.5, "chat_z": -0.27, "clips_seen": 0, "audio_z": 0.0, "lag_est_s": 6.4, "moments": 3}
+{"ts": "2026-12-06T11:42:44", "level": "WARNING", "event": "transcriber_slow", "proc_s": 12.6, "block_s": 8.5, "hint": "use model tiny.en or compute_type int8"}
+{"ts": "2026-12-06T11:42:45", "level": "INFO", "event": "speech_event", "t": 1660.81, "kind": "keyword", "weight": 0.4, "text": "fucking"}
+{"ts": "2026-12-06T11:42:47", "level": "INFO", "event": "speech_event", "t": 1663.79, "kind": "keyword", "weight": 0.4, "text": "bro"}
+{"ts": "2026-12-06T11:42:59", "level": "INFO", "event": "speech_event", "t": 1679.51, "kind": "keyword", "weight": 0.8, "text": "what the"}
+{"ts": "2026-12-06T11:42:59", "level": "INFO", "event": "speech_event", "t": 1679.65, "kind": "keyword", "weight": 0.6, "text": "fuck"}
+{"ts": "2026-12-06T11:43:03", "level": "INFO", "event": "notice", "kind": "subs", "count": 1}
+{"ts": "2026-12-06T11:43:05", "level": "INFO", "event": "status", "t_s": 1683, "state": "IDLE", "msg_rate": 3.1, "chat_z": 2.02, "clips_seen": 0, "audio_z": -0.08, "lag_est_s": 6.4, "moments": 3}
+{"ts": "2026-12-06T11:43:11", "level": "INFO", "event": "event_start", "t_s": 1689.0, "primary_z": 5.4}
+{"ts": "2026-12-06T11:43:15", "level": "INFO", "event": "speech_event", "t": 1690.67, "kind": "sentiment_swing", "weight": 0.6, "text": "-0.7->+0.7"}
+{"ts": "2026-12-06T11:43:19", "level": "INFO", "event": "lag_estimate", "best_lag_s": 4, "corr": 0.156, "smoothed_s": 5.7}
+{"ts": "2026-12-06T11:43:35", "level": "INFO", "event": "status", "t_s": 1713, "state": "ACTIVE", "msg_rate": 7.6, "chat_z": 8.09, "clips_seen": 0, "audio_z": 0.67, "lag_est_s": 5.7, "moments": 3}
+{"ts": "2026-12-06T11:43:41", "level": "WARNING", "event": "transcriber_slow", "proc_s": 9.4, "block_s": 8.5, "hint": "use model tiny.en or compute_type int8"}
+{"ts": "2026-12-06T11:43:54", "level": "WARNING", "event": "transcriber_slow", "proc_s": 8.4, "block_s": 8.5, "hint": "use model tiny.en or compute_type int8"}
+{"ts": "2026-12-06T11:44:06", "level": "INFO", "event": "status", "t_s": 1744, "state": "ACTIVE", "msg_rate": 5.7, "chat_z": 4.5, "clips_seen": 0, "audio_z": 0.18, "lag_est_s": 5.7, "moments": 3}
+{"ts": "2026-12-06T11:44:15", "level": "INFO", "event": "moment_flagged", "score": 0.728, "n_signals": 5, "maxz": {"msg_rate": 10.25, "emote_density": 2.78, "chatter_rate": 7.96, "repeat_ratio": 2.28, "caps_ratio": 2.47}, "thresholds": {"score": 0.3, "min_signals": 2, "secondary_z": 2.0}, "trigger_time_s": 1703.5}
+{"ts": "2026-12-06T11:44:15", "level": "INFO", "event": "moment_final", "trigger_time_s": 1703.84, "score": 0.75, "chat_score": 0.73, "bonuses": {"speech": 0.02}, "audio_lead": null}
+{"ts": "2026-12-06T11:44:20", "level": "INFO", "event": "lag_estimate", "best_lag_s": 10, "corr": 0.162, "smoothed_s": 7.0}
+{"ts": "2026-12-06T11:44:37", "level": "WARNING", "event": "transcriber_slow", "proc_s": 7.3, "block_s": 8.5, "hint": "use model tiny.en or compute_type int8"}
+{"ts": "2026-12-06T11:44:37", "level": "INFO", "event": "status", "t_s": 1775, "state": "IDLE", "msg_rate": 5.0, "chat_z": 3.71, "clips_seen": 0, "audio_z": -0.71, "lag_est_s": 7.0, "moments": 4}
+{"ts": "2026-12-06T11:44:45", "level": "INFO", "event": "speech_event", "t": 1784.23, "kind": "keyword", "weight": 1.0, "text": "oh my god"}
+{"ts": "2026-12-06T11:44:45", "level": "INFO", "event": "speech_event", "t": 1781.83, "kind": "keyword", "weight": 0.6, "text": "fuck"}
+{"ts": "2026-12-06T11:45:01", "level": "INFO", "event": "speech_event", "t": 1796.07, "kind": "keyword", "weight": 0.6, "text": "shit"}
+{"ts": "2026-12-06T11:45:01", "level": "INFO", "event": "speech_event", "t": 1798.87, "kind": "keyword", "weight": 0.4, "text": "bro"}
+{"ts": "2026-12-06T11:45:08", "level": "INFO", "event": "status", "t_s": 1806, "state": "IDLE", "msg_rate": 2.4, "chat_z": 0.67, "clips_seen": 0, "audio_z": -0.07, "lag_est_s": 7.0, "moments": 4}
+{"ts": "2026-12-06T11:45:16", "level": "INFO", "event": "event_start", "t_s": 1814.0, "primary_z": 3.93}
+{"ts": "2026-12-06T11:45:20", "level": "INFO", "event": "lag_estimate", "best_lag_s": 4, "corr": 0.197, "smoothed_s": 6.1}
+{"ts": "2026-12-06T11:45:38", "level": "INFO", "event": "status", "t_s": 1836, "state": "ACTIVE", "msg_rate": 4.1, "chat_z": 2.22, "clips_seen": 0, "audio_z": 0.85, "lag_est_s": 6.1, "moments": 4}
+{"ts": "2026-12-06T11:45:38", "level": "INFO", "event": "speech_event", "t": 1837.99, "kind": "keyword", "weight": 0.6, "text": "shit"}
+{"ts": "2026-12-06T11:45:38", "level": "INFO", "event": "speech_event", "t": 1838.51, "kind": "keyword", "weight": 0.3, "text": "dude"}
+{"ts": "2026-12-06T11:45:47", "level": "INFO", "event": "speech_event", "t": 1844.05, "kind": "keyword", "weight": 0.3, "text": "dude"}
+{"ts": "2026-12-06T11:45:52", "level": "INFO", "event": "speech_event", "t": 1852.81, "kind": "keyword", "weight": 0.6, "text": "fuck"}
+{"ts": "2026-12-06T11:46:09", "level": "INFO", "event": "status", "t_s": 1867, "state": "ACTIVE", "msg_rate": 5.5, "chat_z": 3.57, "clips_seen": 0, "audio_z": 1.09, "lag_est_s": 6.1, "moments": 4}
+{"ts": "2026-12-06T11:46:09", "level": "INFO", "event": "notice", "kind": "subs", "count": 1}
+{"ts": "2026-12-06T11:46:16", "level": "INFO", "event": "speech_event", "t": 1870.61, "kind": "sentiment_swing", "weight": 0.6, "text": "+0.8->-0.2"}
+{"ts": "2026-12-06T11:46:21", "level": "INFO", "event": "lag_estimate", "best_lag_s": 9, "corr": 0.238, "smoothed_s": 7.0}
+{"ts": "2026-12-06T11:46:21", "level": "INFO", "event": "speech_event", "t": 1880.87, "kind": "keyword", "weight": 0.6, "text": "shit"}
+{"ts": "2026-12-06T11:46:26", "level": "INFO", "event": "moment_flagged", "score": 0.459, "n_signals": 4, "maxz": {"msg_rate": 4.5, "emote_density": 3.12, "chatter_rate": 4.32, "repeat_ratio": 1.54, "caps_ratio": 2.29}, "thresholds": {"score": 0.3, "min_signals": 2, "secondary_z": 2.0}, "trigger_time_s": 1831.5}
+{"ts": "2026-12-06T11:46:26", "level": "INFO", "event": "moment_final", "trigger_time_s": 1830.55, "score": 0.5, "chat_score": 0.46, "bonuses": {"speech": 0.04}, "audio_lead": null}
+{"ts": "2026-12-06T11:46:31", "level": "INFO", "event": "speech_event", "t": 1891.53, "kind": "keyword", "weight": 0.6, "text": "shit"}
+{"ts": "2026-12-06T11:46:31", "level": "INFO", "event": "speech_event", "t": 1891.53, "kind": "sentiment_swing", "weight": 0.6, "text": "+0.4->-0.6"}
+{"ts": "2026-12-06T11:46:40", "level": "INFO", "event": "status", "t_s": 1898, "state": "IDLE", "msg_rate": 3.8, "chat_z": 1.93, "clips_seen": 0, "audio_z": 0.63, "lag_est_s": 7.0, "moments": 5}
+{"ts": "2026-12-06T11:46:54", "level": "WARNING", "event": "transcriber_slow", "proc_s": 10.1, "block_s": 8.5, "hint": "use model tiny.en or compute_type int8"}
+{"ts": "2026-12-06T11:46:54", "level": "INFO", "event": "speech_event", "t": 1901.15, "kind": "sentiment_swing", "weight": 0.6, "text": "-0.5->+0.4"}
+{"ts": "2026-12-06T11:46:54", "level": "INFO", "event": "speech_event", "t": 1904.87, "kind": "keyword", "weight": 0.4, "text": "bro"}
+{"ts": "2026-12-06T11:47:11", "level": "INFO", "event": "status", "t_s": 1929, "state": "IDLE", "msg_rate": 5.4, "chat_z": 3.47, "clips_seen": 0, "audio_z": 0.4, "lag_est_s": 7.0, "moments": 5}
+{"ts": "2026-12-06T11:47:12", "level": "WARNING", "event": "transcriber_slow", "proc_s": 18.1, "block_s": 8.5, "hint": "use model tiny.en or compute_type int8"}
+{"ts": "2026-12-06T11:47:21", "level": "INFO", "event": "lag_estimate", "best_lag_s": 9, "corr": 0.243, "smoothed_s": 7.6}
+{"ts": "2026-12-06T11:47:22", "level": "WARNING", "event": "transcriber_dropped_block", "dropped_total": 1, "hint": "PC too slow: use model tiny.en"}
+{"ts": "2026-12-06T11:47:29", "level": "WARNING", "event": "transcriber_slow", "proc_s": 16.6, "block_s": 8.5, "hint": "use model tiny.en or compute_type int8"}
+{"ts": "2026-12-06T11:47:29", "level": "INFO", "event": "speech_event", "t": 1917.25, "kind": "keyword", "weight": 0.3, "text": "dude"}
+{"ts": "2026-12-06T11:47:29", "level": "INFO", "event": "speech_event", "t": 1919.35, "kind": "keyword", "weight": 0.3, "text": "dude"}
+{"ts": "2026-12-06T11:47:30", "level": "INFO", "event": "speech_event", "t": 1933.03, "kind": "keyword", "weight": 0.4, "text": "bro"}
+{"ts": "2026-12-06T11:47:33", "level": "INFO", "event": "speech_event", "t": 1942.39, "kind": "keyword", "weight": 0.3, "text": "dude"}
+{"ts": "2026-12-06T11:47:33", "level": "INFO", "event": "speech_event", "t": 1947.03, "kind": "keyword", "weight": 0.4, "text": "bro"}
+{"ts": "2026-12-06T11:47:35", "level": "INFO", "event": "speech_event", "t": 1948.23, "kind": "keyword", "weight": 0.3, "text": "dude"}
+{"ts": "2026-12-06T11:47:35", "level": "INFO", "event": "speech_event", "t": 1950.99, "kind": "keyword", "weight": 0.3, "text": "dude"}
+{"ts": "2026-12-06T11:47:38", "level": "INFO", "event": "speech_event", "t": 1958.85, "kind": "keyword", "weight": 0.4, "text": "fucking"}
+{"ts": "2026-12-06T11:47:38", "level": "INFO", "event": "speech_event", "t": 1957.37, "kind": "repeat", "weight": 0.6, "text": "yeah x3"}
+{"ts": "2026-12-06T11:47:38", "level": "INFO", "event": "speech_event", "t": 1955.93, "kind": "qa_punchline", "weight": 1.0, "text": "Summer? Yeah, yeah. Yeah, that's when kids do fucking"}
+{"ts": "2026-12-06T11:47:42", "level": "INFO", "event": "status", "t_s": 1960, "state": "IDLE", "msg_rate": 1.5, "chat_z": -0.34, "clips_seen": 0, "audio_z": -0.33, "lag_est_s": 7.6, "moments": 5}
+{"ts": "2026-12-06T11:47:57", "level": "INFO", "event": "event_start", "t_s": 1975.0, "primary_z": 5.56}
+{"ts": "2026-12-06T11:48:02", "level": "INFO", "event": "speech_event", "t": 1981.21, "kind": "keyword", "weight": 0.3, "text": "dude"}
+{"ts": "2026-12-06T11:48:07", "level": "INFO", "event": "speech_event", "t": 1985.49, "kind": "keyword", "weight": 0.4, "text": "bro"}
+{"ts": "2026-12-06T11:48:07", "level": "INFO", "event": "speech_event", "t": 1985.49, "kind": "qa_punchline", "weight": 1.0, "text": "Bro, I was probably like,"}
+{"ts": "2026-12-06T11:48:07", "level": "INFO", "event": "speech_event", "t": 1988.79, "kind": "keyword", "weight": 0.3, "text": "dude"}
+{"ts": "2026-12-06T11:48:07", "level": "INFO", "event": "speech_event", "t": 1987.13, "kind": "sentiment_swing", "weight": 0.6, "text": "+0.4->-0.6"}
+{"ts": "2026-12-06T11:48:12", "level": "INFO", "event": "status", "t_s": 1990, "state": "ACTIVE", "msg_rate": 2.5, "chat_z": 0.37, "clips_seen": 0, "audio_z": -0.18, "lag_est_s": 7.6, "moments": 5}
+{"ts": "2026-12-06T11:48:14", "level": "INFO", "event": "moment_flagged", "score": 0.558, "n_signals": 3, "maxz": {"msg_rate": 6.45, "emote_density": 2.35, "chatter_rate": 5.4, "repeat_ratio": 1.5, "caps_ratio": 1.85}, "thresholds": {"score": 0.3, "min_signals": 2, "secondary_z": 2.0}, "trigger_time_s": 1968.5}
+{"ts": "2026-12-06T11:48:14", "level": "INFO", "event": "moment_final", "trigger_time_s": 1949.93, "score": 0.63, "chat_score": 0.56, "bonuses": {"speech": 0.08}, "audio_lead": null}
+{"ts": "2026-12-06T11:48:22", "level": "INFO", "event": "lag_estimate", "best_lag_s": 3, "corr": 0.144, "smoothed_s": 6.2}
+{"ts": "2026-12-06T11:48:28", "level": "WARNING", "event": "transcriber_slow", "proc_s": 17.2, "block_s": 8.5, "hint": "use model tiny.en or compute_type int8"}
+{"ts": "2026-12-06T11:48:39", "level": "WARNING", "event": "transcriber_slow", "proc_s": 10.2, "block_s": 8.5, "hint": "use model tiny.en or compute_type int8"}
+{"ts": "2026-12-06T11:48:40", "level": "INFO", "event": "speech_event", "t": 2013.23, "kind": "keyword", "weight": 0.4, "text": "fucking"}
+{"ts": "2026-12-06T11:48:42", "level": "INFO", "event": "status", "t_s": 2020, "state": "IDLE", "msg_rate": 4.0, "chat_z": 1.42, "clips_seen": 0, "audio_z": -0.46, "lag_est_s": 6.2, "moments": 6}
+{"ts": "2026-12-06T11:48:50", "level": "INFO", "event": "speech_event", "t": 2028.49, "kind": "keyword", "weight": 0.6, "text": "shit"}
+{"ts": "2026-12-06T11:49:13", "level": "INFO", "event": "status", "t_s": 2051, "state": "IDLE", "msg_rate": 1.8, "chat_z": -0.27, "clips_seen": 0, "audio_z": 0.22, "lag_est_s": 6.2, "moments": 6}
+{"ts": "2026-12-06T11:49:23", "level": "INFO", "event": "lag_estimate", "best_lag_s": 3, "corr": 0.101, "smoothed_s": 5.2}
+{"ts": "2026-12-06T11:49:24", "level": "WARNING", "event": "transcriber_slow", "proc_s": 15.9, "block_s": 8.5, "hint": "use model tiny.en or compute_type int8"}
+{"ts": "2026-12-06T11:49:29", "level": "INFO", "event": "event_start", "t_s": 2067.0, "primary_z": 3.82}
+{"ts": "2026-12-06T11:49:34", "level": "INFO", "event": "speech_event", "t": 2070.44, "kind": "keyword", "weight": 0.8, "text": "what the"}
+{"ts": "2026-12-06T11:49:34", "level": "INFO", "event": "speech_event", "t": 2070.9, "kind": "keyword", "weight": 0.6, "text": "fuck"}
+{"ts": "2026-12-06T11:49:34", "level": "INFO", "event": "speech_event", "t": 2072.1, "kind": "sentiment_swing", "weight": 0.6, "text": "-0.8->+0.4"}
+{"ts": "2026-12-06T11:49:38", "level": "INFO", "event": "speech_event", "t": 2078.45, "kind": "sentiment_swing", "weight": 0.6, "text": "+0.7->-0.5"}
+{"ts": "2026-12-06T11:49:43", "level": "INFO", "event": "status", "t_s": 2081, "state": "ACTIVE", "msg_rate": 4.9, "chat_z": 1.95, "clips_seen": 0, "audio_z": -0.54, "lag_est_s": 5.2, "moments": 6}
+{"ts": "2026-12-06T11:49:53", "level": "INFO", "event": "speech_event", "t": 2088.45, "kind": "keyword", "weight": 0.4, "text": "fucking"}
+{"ts": "2026-12-06T11:49:53", "level": "INFO", "event": "speech_event", "t": 2094.91, "kind": "keyword", "weight": 0.4, "text": "fucking"}
+{"ts": "2026-12-06T11:50:03", "level": "INFO", "event": "moment_flagged", "score": 0.426, "n_signals": 2, "maxz": {"msg_rate": 5.17, "emote_density": 1.04, "chatter_rate": 4.55, "repeat_ratio": 1.05, "caps_ratio": 1.18}, "thresholds": {"score": 0.3, "min_signals": 2, "secondary_z": 2.0}, "trigger_time_s": 2056.5}
+{"ts": "2026-12-06T11:50:03", "level": "INFO", "event": "moment_final", "trigger_time_s": 2057.26, "score": 0.45, "chat_score": 0.43, "bonuses": {"speech": 0.03}, "audio_lead": null}
+{"ts": "2026-12-06T11:50:12", "level": "INFO", "event": "speech_event", "t": 2112.43, "kind": "keyword", "weight": 0.4, "text": "fucking"}
+{"ts": "2026-12-06T11:50:12", "level": "INFO", "event": "speech_event", "t": 2115.85, "kind": "keyword", "weight": 0.4, "text": "bro"}
+{"ts": "2026-12-06T11:50:13", "level": "INFO", "event": "status", "t_s": 2111, "state": "IDLE", "msg_rate": 1.8, "chat_z": -0.27, "clips_seen": 0, "audio_z": -0.05, "lag_est_s": 5.2, "moments": 7}
+{"ts": "2026-12-06T11:50:29", "level": "INFO", "event": "notice", "kind": "gifts", "count": 1}
+{"ts": "2026-12-06T11:50:44", "level": "INFO", "event": "status", "t_s": 2142, "state": "IDLE", "msg_rate": 0.6, "chat_z": -1.08, "clips_seen": 0, "audio_z": -0.62, "lag_est_s": 5.2, "moments": 7}
+{"ts": "2026-12-06T11:50:51", "level": "INFO", "event": "speech_event", "t": 2149.86, "kind": "keyword", "weight": 1.0, "text": "no way"}
+{"ts": "2026-12-06T11:51:11", "level": "INFO", "event": "speech_event", "t": 2167.77, "kind": "keyword", "weight": 0.3, "text": "dude"}
+{"ts": "2026-12-06T11:51:11", "level": "INFO", "event": "speech_event", "t": 2167.77, "kind": "qa_punchline", "weight": 1.0, "text": "Dude, I know you to try it."}
+{"ts": "2026-12-06T11:51:12", "level": "INFO", "event": "notice", "kind": "subs", "count": 1}
+{"ts": "2026-12-06T11:51:14", "level": "INFO", "event": "status", "t_s": 2172, "state": "IDLE", "msg_rate": 1.2, "chat_z": -0.67, "clips_seen": 0, "audio_z": 0.48, "lag_est_s": 5.2, "moments": 7}
+{"ts": "2026-12-06T11:51:24", "level": "INFO", "event": "lag_estimate", "best_lag_s": 3, "corr": 0.104, "smoothed_s": 4.6}
+{"ts": "2026-12-06T11:51:29", "level": "INFO", "event": "notice", "kind": "subs", "count": 1}
+{"ts": "2026-12-06T11:51:36", "level": "WARNING", "event": "transcriber_slow", "proc_s": 13.0, "block_s": 8.5, "hint": "use model tiny.en or compute_type int8"}
+{"ts": "2026-12-06T11:51:44", "level": "INFO", "event": "status", "t_s": 2202, "state": "IDLE", "msg_rate": 1.4, "chat_z": -0.61, "clips_seen": 0, "audio_z": -0.25, "lag_est_s": 4.6, "moments": 7}
+{"ts": "2026-12-06T11:52:08", "level": "INFO", "event": "speech_event", "t": 2225.91, "kind": "keyword", "weight": 0.6, "text": "shit"}
+{"ts": "2026-12-06T11:52:08", "level": "INFO", "event": "speech_event", "t": 2225.13, "kind": "keyword", "weight": 0.3, "text": "dude"}
+{"ts": "2026-12-06T11:52:14", "level": "INFO", "event": "status", "t_s": 2232, "state": "IDLE", "msg_rate": 1.1, "chat_z": -0.81, "clips_seen": 0, "audio_z": 0.71, "lag_est_s": 4.6, "moments": 7}
+{"ts": "2026-12-06T11:52:22", "level": "WARNING", "event": "transcriber_slow", "proc_s": 11.2, "block_s": 8.5, "hint": "use model tiny.en or compute_type int8"}
+{"ts": "2026-12-06T11:52:41", "level": "INFO", "event": "speech_event", "t": 2260.39, "kind": "keyword", "weight": 0.4, "text": "bro"}
+{"ts": "2026-12-06T11:52:41", "level": "INFO", "event": "speech_event", "t": 2260.39, "kind": "qa_punchline", "weight": 1.0, "text": "Bro, I'd be like nervous that something would cut it all."}
+{"ts": "2026-12-06T11:52:45", "level": "INFO", "event": "status", "t_s": 2263, "state": "IDLE", "msg_rate": 2.4, "chat_z": 0.15, "clips_seen": 0, "audio_z": 1.3, "lag_est_s": 4.6, "moments": 7}
+{"ts": "2026-12-06T11:52:46", "level": "INFO", "event": "speech_event", "t": 2265.55, "kind": "keyword", "weight": 0.6, "text": "fuck"}
+{"ts": "2026-12-06T11:52:46", "level": "INFO", "event": "speech_event", "t": 2264.77, "kind": "qa_punchline", "weight": 1.0, "text": "You the fuck."}
+{"ts": "2026-12-06T11:52:46", "level": "INFO", "event": "speech_event", "t": 2267.87, "kind": "sentiment_swing", "weight": 0.6, "text": "-0.5->+0.4"}
+{"ts": "2026-12-06T11:52:56", "level": "INFO", "event": "notice", "kind": "subs", "count": 1}
+{"ts": "2026-12-06T11:53:00", "level": "INFO", "event": "speech_event", "t": 2278.65, "kind": "keyword", "weight": 1.0, "text": "oh my god"}
+{"ts": "2026-12-06T11:53:16", "level": "INFO", "event": "status", "t_s": 2294, "state": "IDLE", "msg_rate": 2.7, "chat_z": 0.27, "clips_seen": 0, "audio_z": 0.01, "lag_est_s": 4.6, "moments": 7}
+{"ts": "2026-12-06T11:53:24", "level": "INFO", "event": "lag_estimate", "best_lag_s": 13, "corr": 0.104, "smoothed_s": 7.1}
+{"ts": "2026-12-06T11:53:44", "level": "INFO", "event": "speech_event", "t": 2319.87, "kind": "keyword", "weight": 0.6, "text": "shit"}
+{"ts": "2026-12-06T11:53:47", "level": "INFO", "event": "status", "t_s": 2325, "state": "IDLE", "msg_rate": 2.5, "chat_z": 0.15, "clips_seen": 0, "audio_z": -1.1, "lag_est_s": 7.1, "moments": 7}
+{"ts": "2026-12-06T11:53:49", "level": "INFO", "event": "speech_event", "t": 2332.47, "kind": "qa_punchline", "weight": 1.0, "text": "The money won before this."}
+{"ts": "2026-12-06T11:53:58", "level": "INFO", "event": "speech_event", "t": 2338.32, "kind": "sentiment_swing", "weight": 0.6, "text": "+0.8->-0.7"}
+{"ts": "2026-12-06T11:54:18", "level": "INFO", "event": "status", "t_s": 2356, "state": "IDLE", "msg_rate": 3.1, "chat_z": 0.6, "clips_seen": 0, "audio_z": -1.42, "lag_est_s": 7.1, "moments": 7}
+{"ts": "2026-12-06T11:54:25", "level": "INFO", "event": "lag_estimate", "best_lag_s": 3, "corr": 0.146, "smoothed_s": 5.9}
+{"ts": "2026-12-06T11:54:27", "level": "WARNING", "event": "transcriber_slow", "proc_s": 11.1, "block_s": 8.5, "hint": "use model tiny.en or compute_type int8"}
+{"ts": "2026-12-06T11:54:27", "level": "INFO", "event": "speech_event", "t": 2358.77, "kind": "keyword", "weight": 0.6, "text": "wow"}
+{"ts": "2026-12-06T11:54:27", "level": "INFO", "event": "speech_event", "t": 2361.23, "kind": "qa_punchline", "weight": 1.0, "text": "hope you enjoyed it."}
+{"ts": "2026-12-06T11:54:28", "level": "INFO", "event": "speech_event", "t": 2366.97, "kind": "keyword", "weight": 0.5, "text": "crazy"}
+{"ts": "2026-12-06T11:54:48", "level": "INFO", "event": "status", "t_s": 2386, "state": "IDLE", "msg_rate": 1.6, "chat_z": -0.52, "clips_seen": 0, "audio_z": -0.51, "lag_est_s": 5.9, "moments": 7}
+{"ts": "2026-12-06T11:55:07", "level": "WARNING", "event": "transcriber_slow", "proc_s": 17.1, "block_s": 8.5, "hint": "use model tiny.en or compute_type int8"}
+{"ts": "2026-12-06T11:55:18", "level": "INFO", "event": "status", "t_s": 2416, "state": "IDLE", "msg_rate": 1.1, "chat_z": -0.9, "clips_seen": 0, "audio_z": -0.04, "lag_est_s": 5.9, "moments": 7}
+{"ts": "2026-12-06T11:55:26", "level": "INFO", "event": "lag_estimate", "best_lag_s": 22, "corr": 0.184, "smoothed_s": 10.7}
+{"ts": "2026-12-06T11:55:30", "level": "INFO", "event": "notice", "kind": "subs", "count": 1}
+{"ts": "2026-12-06T11:55:41", "level": "INFO", "event": "notice", "kind": "subs", "count": 1}
+{"ts": "2026-12-06T11:55:49", "level": "INFO", "event": "status", "t_s": 2447, "state": "IDLE", "msg_rate": 2.4, "chat_z": 0.07, "clips_seen": 0, "audio_z": -3.07, "lag_est_s": 10.7, "moments": 7}
+{"ts": "2026-12-06T11:56:06", "level": "INFO", "event": "event_start", "t_s": 2464.0, "primary_z": 3.82}
+{"ts": "2026-12-06T11:56:14", "level": "INFO", "event": "notice", "kind": "subs", "count": 1}
+{"ts": "2026-12-06T11:56:17", "level": "INFO", "event": "speech_event", "t": 2473.52, "kind": "keyword", "weight": 0.6, "text": "shit"}
+{"ts": "2026-12-06T11:56:17", "level": "INFO", "event": "speech_event", "t": 2477.76, "kind": "sentiment_swing", "weight": 0.6, "text": "-0.6->+0.4"}
+{"ts": "2026-12-06T11:56:19", "level": "INFO", "event": "status", "t_s": 2477, "state": "ACTIVE", "msg_rate": 9.0, "chat_z": 4.45, "clips_seen": 0, "audio_z": 0.1, "lag_est_s": 10.7, "moments": 7}
+{"ts": "2026-12-06T11:56:35", "level": "WARNING", "event": "transcriber_slow", "proc_s": 14.0, "block_s": 8.5, "hint": "use model tiny.en or compute_type int8"}
+{"ts": "2026-12-06T11:56:35", "level": "INFO", "event": "speech_event", "t": 2485.97, "kind": "qa_punchline", "weight": 1.0, "text": "you look great?"}
+{"ts": "2026-12-06T11:56:36", "level": "INFO", "event": "speech_event", "t": 2490.23, "kind": "keyword", "weight": 0.6, "text": "oh no"}
+{"ts": "2026-12-06T11:56:36", "level": "INFO", "event": "speech_event", "t": 2489.37, "kind": "keyword", "weight": 0.4, "text": "bro"}
+{"ts": "2026-12-06T11:56:50", "level": "INFO", "event": "status", "t_s": 2508, "state": "ACTIVE", "msg_rate": 8.3, "chat_z": 3.56, "clips_seen": 0, "audio_z": -0.16, "lag_est_s": 10.7, "moments": 7}
+{"ts": "2026-12-06T11:57:07", "level": "WARNING", "event": "transcriber_slow", "proc_s": 17.2, "block_s": 8.5, "hint": "use model tiny.en or compute_type int8"}
+{"ts": "2026-12-06T11:57:07", "level": "INFO", "event": "speech_event", "t": 2510.75, "kind": "repeat", "weight": 0.6, "text": "ooze x6"}
+{"ts": "2026-12-06T11:57:14", "level": "INFO", "event": "moment_flagged", "score": 0.392, "n_signals": 2, "maxz": {"msg_rate": 4.45, "emote_density": 0.59, "chatter_rate": 4.72, "repeat_ratio": 1.36, "caps_ratio": 1.58}, "thresholds": {"score": 0.3, "min_signals": 2, "secondary_z": 2.0}, "trigger_time_s": 2499.5}
+{"ts": "2026-12-06T11:57:14", "level": "INFO", "event": "moment_final", "trigger_time_s": 2479.97, "score": 0.48, "chat_score": 0.39, "bonuses": {"speech": 0.09}, "audio_lead": null}
+{"ts": "2026-12-06T11:57:20", "level": "INFO", "event": "status", "t_s": 2538, "state": "IDLE", "msg_rate": 2.9, "chat_z": 0.11, "clips_seen": 0, "audio_z": 1.92, "lag_est_s": 10.7, "moments": 8}
+{"ts": "2026-12-06T11:57:20", "level": "INFO", "event": "speech_event", "t": 2536.74, "kind": "keyword", "weight": 0.3, "text": "dude"}
+{"ts": "2026-12-06T11:57:25", "level": "INFO", "event": "speech_event", "t": 2545.7, "kind": "keyword", "weight": 0.6, "text": "damn"}
+{"ts": "2026-12-06T11:57:39", "level": "INFO", "event": "speech_event", "t": 2562.05, "kind": "exclaim", "weight": 0.3, "text": "This is hot!"}
+{"ts": "2026-12-06T11:57:39", "level": "INFO", "event": "speech_event", "t": 2562.05, "kind": "qa_punchline", "weight": 1.0, "text": "This is hot!"}
+{"ts": "2026-12-06T11:57:40", "level": "INFO", "event": "notice", "kind": "subs", "count": 1}
+{"ts": "2026-12-06T11:57:49", "level": "INFO", "event": "speech_event", "t": 2564.05, "kind": "keyword", "weight": 0.3, "text": "dude"}
+{"ts": "2026-12-06T11:57:49", "level": "INFO", "event": "speech_event", "t": 2567.15, "kind": "keyword", "weight": 0.3, "text": "dude"}
+{"ts": "2026-12-06T11:57:51", "level": "INFO", "event": "status", "t_s": 2569, "state": "IDLE", "msg_rate": 1.5, "chat_z": -0.67, "clips_seen": 0, "audio_z": 2.34, "lag_est_s": 10.7, "moments": 8}
+{"ts": "2026-12-06T11:58:18", "level": "INFO", "event": "speech_event", "t": 2598.45, "kind": "keyword", "weight": 0.6, "text": "fuck"}
+{"ts": "2026-12-06T11:58:18", "level": "INFO", "event": "speech_event", "t": 2597.65, "kind": "qa_punchline", "weight": 1.0, "text": "a little bit. I fuck it."}
+{"ts": "2026-12-06T11:58:22", "level": "INFO", "event": "status", "t_s": 2600, "state": "IDLE", "msg_rate": 2.7, "chat_z": 0.06, "clips_seen": 0, "audio_z": 2.22, "lag_est_s": 10.7, "moments": 8}
+{"ts": "2026-12-06T11:58:22", "level": "INFO", "event": "speech_event", "t": 2603.61, "kind": "qa_punchline", "weight": 1.0, "text": "Like just super low. What do you mean by like I just want I "}
+{"ts": "2026-12-06T11:58:32", "level": "INFO", "event": "speech_event", "t": 2609.24, "kind": "keyword", "weight": 1.0, "text": "oh my god"}
+{"ts": "2026-12-06T11:58:41", "level": "INFO", "event": "event_start", "t_s": 2619.0, "primary_z": 3.5}
+{"ts": "2026-12-06T11:58:46", "level": "INFO", "event": "speech_event", "t": 2626.98, "kind": "keyword", "weight": 0.6, "text": "shit"}
+{"ts": "2026-12-06T11:58:52", "level": "INFO", "event": "status", "t_s": 2630, "state": "ACTIVE", "msg_rate": 2.9, "chat_z": 0.25, "clips_seen": 0, "audio_z": -0.09, "lag_est_s": 10.7, "moments": 8}
+{"ts": "2026-12-06T11:58:53", "level": "INFO", "event": "moment_flagged", "score": 0.337, "n_signals": 3, "maxz": {"msg_rate": 3.62, "emote_density": 1.0, "chatter_rate": 2.97, "repeat_ratio": 1.31, "caps_ratio": 3.25}, "thresholds": {"score": 0.3, "min_signals": 2, "secondary_z": 2.0}, "trigger_time_s": 2605.5}
+{"ts": "2026-12-06T11:58:53", "level": "INFO", "event": "moment_final", "trigger_time_s": 2591.65, "score": 0.44, "chat_score": 0.34, "bonuses": {"speech": 0.1}, "audio_lead": null}
+{"ts": "2026-12-06T11:58:56", "level": "INFO", "event": "speech_event", "t": 2636.35, "kind": "keyword", "weight": 1.0, "text": "oh my god"}
+{"ts": "2026-12-06T11:58:56", "level": "INFO", "event": "speech_event", "t": 2634.73, "kind": "keyword", "weight": 0.4, "text": "fucking"}
+{"ts": "2026-12-06T11:58:56", "level": "INFO", "event": "speech_event", "t": 2640.77, "kind": "keyword", "weight": 0.5, "text": "crazy"}
+{"ts": "2026-12-06T11:59:23", "level": "INFO", "event": "status", "t_s": 2661, "state": "IDLE", "msg_rate": 2.6, "chat_z": 0.0, "clips_seen": 0, "audio_z": 2.14, "lag_est_s": 10.7, "moments": 9}
+{"ts": "2026-12-06T11:59:25", "level": "INFO", "event": "speech_event", "t": 2668.89, "kind": "exclaim", "weight": 0.3, "text": "Yeah!"}
+{"ts": "2026-12-06T11:59:28", "level": "INFO", "event": "lag_estimate", "best_lag_s": 17, "corr": 0.109, "smoothed_s": 12.6}
+{"ts": "2026-12-06T11:59:52", "level": "WARNING", "event": "transcriber_slow", "proc_s": 14.5, "block_s": 8.5, "hint": "use model tiny.en or compute_type int8"}
+{"ts": "2026-12-06T11:59:52", "level": "INFO", "event": "speech_event", "t": 2679.86, "kind": "keyword", "weight": 0.6, "text": "shit"}
+{"ts": "2026-12-06T11:59:52", "level": "INFO", "event": "speech_event", "t": 2682.32, "kind": "keyword", "weight": 0.4, "text": "bro"}
+{"ts": "2026-12-06T11:59:54", "level": "INFO", "event": "status", "t_s": 2692, "state": "IDLE", "msg_rate": 1.9, "chat_z": -0.4, "clips_seen": 0, "audio_z": 1.82, "lag_est_s": 12.6, "moments": 9}
+{"ts": "2026-12-06T11:59:55", "level": "INFO", "event": "speech_event", "t": 2693.92, "kind": "keyword", "weight": 0.6, "text": "i cant"}
+{"ts": "2026-12-06T11:59:55", "level": "INFO", "event": "speech_event", "t": 2695.24, "kind": "keyword", "weight": 0.4, "text": "bro"}
+{"ts": "2026-12-06T12:00:08", "level": "INFO", "event": "event_start", "t_s": 2706.0, "primary_z": 4.11}
+{"ts": "2026-12-06T12:00:15", "level": "WARNING", "event": "transcriber_slow", "proc_s": 8.5, "block_s": 8.5, "hint": "use model tiny.en or compute_type int8"}
+{"ts": "2026-12-06T12:00:17", "level": "INFO", "event": "speech_event", "t": 2714.45, "kind": "keyword", "weight": 0.4, "text": "bro"}
+{"ts": "2026-12-06T12:00:17", "level": "INFO", "event": "speech_event", "t": 2714.93, "kind": "keyword", "weight": 0.4, "text": "fucking"}
+{"ts": "2026-12-06T12:00:17", "level": "INFO", "event": "speech_event", "t": 2716.89, "kind": "sentiment_swing", "weight": 0.6, "text": "-0.6->+0.4"}
+{"ts": "2026-12-06T12:00:23", "level": "INFO", "event": "moment_flagged", "score": 0.347, "n_signals": 2, "maxz": {"msg_rate": 4.45, "emote_density": 0.0, "chatter_rate": 3.84, "repeat_ratio": 1.65, "caps_ratio": 0.58}, "thresholds": {"score": 0.3, "min_signals": 2, "secondary_z": 2.0}, "trigger_time_s": 2696.5}
+{"ts": "2026-12-06T12:00:23", "level": "INFO", "event": "moment_final", "trigger_time_s": 2687.92, "score": 0.38, "chat_score": 0.35, "bonuses": {"speech": 0.03}, "audio_lead": null}
+{"ts": "2026-12-06T12:00:25", "level": "INFO", "event": "status", "t_s": 2723, "state": "IDLE", "msg_rate": 2.6, "chat_z": 0.07, "clips_seen": 0, "audio_z": 1.61, "lag_est_s": 12.6, "moments": 10}
+{"ts": "2026-12-06T12:00:28", "level": "INFO", "event": "lag_estimate", "best_lag_s": 15, "corr": 0.185, "smoothed_s": 13.3}
+{"ts": "2026-12-06T12:00:31", "level": "WARNING", "event": "transcriber_slow", "proc_s": 9.3, "block_s": 8.5, "hint": "use model tiny.en or compute_type int8"}
+{"ts": "2026-12-06T12:00:36", "level": "INFO", "event": "notice", "kind": "subs", "count": 1}
+{"ts": "2026-12-06T12:00:47", "level": "WARNING", "event": "transcriber_slow", "proc_s": 11.8, "block_s": 8.5, "hint": "use model tiny.en or compute_type int8"}
+{"ts": "2026-12-06T12:00:48", "level": "INFO", "event": "speech_event", "t": 2736.69, "kind": "keyword", "weight": 0.6, "text": "i cant"}
+{"ts": "2026-12-06T12:00:55", "level": "INFO", "event": "status", "t_s": 2753, "state": "IDLE", "msg_rate": 1.8, "chat_z": -0.47, "clips_seen": 0, "audio_z": 0.94, "lag_est_s": 13.3, "moments": 10}
+{"ts": "2026-12-06T12:01:08", "level": "WARNING", "event": "transcriber_slow", "proc_s": 12.5, "block_s": 8.5, "hint": "use model tiny.en or compute_type int8"}
+{"ts": "2026-12-06T12:01:08", "level": "INFO", "event": "speech_event", "t": 2753.67, "kind": "sentiment_swing", "weight": 0.6, "text": "+0.3->-0.8"}
+{"ts": "2026-12-06T12:01:20", "level": "INFO", "event": "speech_event", "t": 2774.55, "kind": "keyword", "weight": 0.6, "text": "shit"}
+{"ts": "2026-12-06T12:01:20", "level": "INFO", "event": "speech_event", "t": 2774.31, "kind": "sentiment_swing", "weight": 0.6, "text": "+0.4->-0.6"}
+{"ts": "2026-12-06T12:01:25", "level": "INFO", "event": "status", "t_s": 2783, "state": "IDLE", "msg_rate": 2.1, "chat_z": -0.22, "clips_seen": 0, "audio_z": 1.34, "lag_est_s": 13.3, "moments": 10}
+{"ts": "2026-12-06T12:01:29", "level": "INFO", "event": "lag_estimate", "best_lag_s": 25, "corr": 0.114, "smoothed_s": 16.8}
+{"ts": "2026-12-06T12:01:30", "level": "INFO", "event": "speech_event", "t": 2793.05, "kind": "sentiment_swing", "weight": 0.6, "text": "+0.6->-0.3"}
+{"ts": "2026-12-06T12:01:56", "level": "INFO", "event": "status", "t_s": 2814, "state": "IDLE", "msg_rate": 2.4, "chat_z": 0.08, "clips_seen": 0, "audio_z": 1.3, "lag_est_s": 16.8, "moments": 10}
+{"ts": "2026-12-06T12:01:58", "level": "INFO", "event": "notice", "kind": "subs", "count": 1}
+{"ts": "2026-12-06T12:02:08", "level": "INFO", "event": "speech_event", "t": 2823.31, "kind": "keyword", "weight": 0.3, "text": "dude"}
+{"ts": "2026-12-06T12:02:23", "level": "INFO", "event": "speech_event", "t": 2841.91, "kind": "keyword", "weight": 0.3, "text": "dude"}
+{"ts": "2026-12-06T12:02:23", "level": "INFO", "event": "speech_event", "t": 2843.21, "kind": "repeat", "weight": 0.6, "text": "joe x3"}
+{"ts": "2026-12-06T12:02:26", "level": "INFO", "event": "status", "t_s": 2844, "state": "IDLE", "msg_rate": 3.0, "chat_z": 0.59, "clips_seen": 0, "audio_z": 0.79, "lag_est_s": 16.8, "moments": 10}
+{"ts": "2026-12-06T12:02:37", "level": "INFO", "event": "speech_event", "t": 2851.73, "kind": "qa_punchline", "weight": 1.0, "text": "the other look like no no"}
+{"ts": "2026-12-06T12:02:42", "level": "INFO", "event": "speech_event", "t": 2858.05, "kind": "keyword", "weight": 0.4, "text": "fucking"}
+{"ts": "2026-12-06T12:02:57", "level": "INFO", "event": "event_start", "t_s": 2875.0, "primary_z": 4.72}
+{"ts": "2026-12-06T12:02:57", "level": "INFO", "event": "status", "t_s": 2875, "state": "ACTIVE", "msg_rate": 7.9, "chat_z": 4.72, "clips_seen": 0, "audio_z": 0.92, "lag_est_s": 16.8, "moments": 10}
+{"ts": "2026-12-06T12:03:28", "level": "INFO", "event": "status", "t_s": 2906, "state": "ACTIVE", "msg_rate": 8.2, "chat_z": 4.35, "clips_seen": 0, "audio_z": 0.75, "lag_est_s": 16.8, "moments": 10}
+{"ts": "2026-12-06T12:03:40", "level": "INFO", "event": "speech_event", "t": 2920.74, "kind": "qa_punchline", "weight": 1.0, "text": "yeah, like a..."}
+{"ts": "2026-12-06T12:03:52", "level": "INFO", "event": "notice", "kind": "subs", "count": 1}
+{"ts": "2026-12-06T12:03:59", "level": "INFO", "event": "status", "t_s": 2937, "state": "ACTIVE", "msg_rate": 4.8, "chat_z": 1.8, "clips_seen": 0, "audio_z": 0.82, "lag_est_s": 16.8, "moments": 10}
+{"ts": "2026-12-06T12:03:59", "level": "INFO", "event": "speech_event", "t": 2938.72, "kind": "keyword", "weight": 0.3, "text": "dude"}
+{"ts": "2026-12-06T12:04:04", "level": "INFO", "event": "notice", "kind": "subs", "count": 1}
+{"ts": "2026-12-06T12:04:30", "level": "INFO", "event": "moment_flagged", "score": 0.712, "n_signals": 4, "maxz": {"msg_rate": 11.13, "emote_density": 2.14, "chatter_rate": 9.19, "repeat_ratio": 1.55, "caps_ratio": 3.14}, "thresholds": {"score": 0.3, "min_signals": 2, "secondary_z": 2.0}, "trigger_time_s": 2868.5}
+{"ts": "2026-12-06T12:04:30", "level": "INFO", "event": "moment_final", "trigger_time_s": 2852.05, "score": 0.73, "chat_score": 0.71, "bonuses": {"speech": 0.01}, "audio_lead": null}
+{"ts": "2026-12-06T12:04:30", "level": "INFO", "event": "status", "t_s": 2968, "state": "IDLE", "msg_rate": 2.4, "chat_z": -0.07, "clips_seen": 0, "audio_z": 0.33, "lag_est_s": 16.8, "moments": 11}
+{"ts": "2026-12-06T12:04:38", "level": "WARNING", "event": "transcriber_slow", "proc_s": 11.4, "block_s": 8.5, "hint": "use model tiny.en or compute_type int8"}
+{"ts": "2026-12-06T12:04:38", "level": "INFO", "event": "speech_event", "t": 2966.59, "kind": "keyword", "weight": 0.3, "text": "dude"}
+{"ts": "2026-12-06T12:04:38", "level": "INFO", "event": "speech_event", "t": 2966.59, "kind": "sentiment_swing", "weight": 0.6, "text": "+0.3->-0.8"}
+{"ts": "2026-12-06T12:04:38", "level": "INFO", "event": "speech_event", "t": 2968.67, "kind": "sentiment_swing", "weight": 0.6, "text": "-0.8->+0.3"}
+{"ts": "2026-12-06T12:05:01", "level": "INFO", "event": "status", "t_s": 2999, "state": "IDLE", "msg_rate": 1.9, "chat_z": -0.3, "clips_seen": 0, "audio_z": 0.5, "lag_est_s": 16.8, "moments": 11}
+{"ts": "2026-12-06T12:05:05", "level": "INFO", "event": "notice", "kind": "subs", "count": 1}
+{"ts": "2026-12-06T12:05:29", "level": "INFO", "event": "notice", "kind": "subs", "count": 1}
+{"ts": "2026-12-06T12:05:31", "level": "INFO", "event": "status", "t_s": 3029, "state": "IDLE", "msg_rate": 1.9, "chat_z": -0.3, "clips_seen": 0, "audio_z": 0.61, "lag_est_s": 16.8, "moments": 11}
+{"ts": "2026-12-06T12:05:31", "level": "INFO", "event": "speech_event", "t": 3026.55, "kind": "sentiment_swing", "weight": 0.6, "text": "+0.7->-0.4"}
+{"ts": "2026-12-06T12:06:01", "level": "INFO", "event": "status", "t_s": 3059, "state": "IDLE", "msg_rate": 1.9, "chat_z": -0.34, "clips_seen": 0, "audio_z": 0.69, "lag_est_s": 16.8, "moments": 11}
+{"ts": "2026-12-06T12:06:15", "level": "INFO", "event": "notice", "kind": "gifts", "count": 1}
+{"ts": "2026-12-06T12:06:23", "level": "WARNING", "event": "transcriber_slow", "proc_s": 10.2, "block_s": 8.5, "hint": "use model tiny.en or compute_type int8"}
+{"ts": "2026-12-06T12:06:26", "level": "INFO", "event": "speech_event", "t": 3077.89, "kind": "keyword", "weight": 0.4, "text": "bro"}
+{"ts": "2026-12-06T12:06:31", "level": "INFO", "event": "lag_estimate", "best_lag_s": 25, "corr": 0.133, "smoothed_s": 19.3}
+{"ts": "2026-12-06T12:06:32", "level": "INFO", "event": "status", "t_s": 3090, "state": "IDLE", "msg_rate": 2.8, "chat_z": 0.4, "clips_seen": 0, "audio_z": -0.34, "lag_est_s": 19.3, "moments": 11}
+{"ts": "2026-12-06T12:06:36", "level": "WARNING", "event": "transcriber_slow", "proc_s": 8.7, "block_s": 8.5, "hint": "use model tiny.en or compute_type int8"}
+{"ts": "2026-12-06T12:06:37", "level": "INFO", "event": "speech_event", "t": 3093.99, "kind": "keyword", "weight": 0.4, "text": "bro"}
+{"ts": "2026-12-06T12:06:47", "level": "INFO", "event": "speech_event", "t": 3106.41, "kind": "keyword", "weight": 0.3, "text": "dude"}
+{"ts": "2026-12-06T12:06:47", "level": "INFO", "event": "speech_event", "t": 3109.25, "kind": "keyword", "weight": 0.3, "text": "dude"}
+{"ts": "2026-12-06T12:07:03", "level": "INFO", "event": "status", "t_s": 3121, "state": "IDLE", "msg_rate": 3.0, "chat_z": 0.42, "clips_seen": 0, "audio_z": 0.73, "lag_est_s": 19.3, "moments": 11}
+{"ts": "2026-12-06T12:07:31", "level": "INFO", "event": "lag_estimate", "best_lag_s": 25, "corr": 0.161, "smoothed_s": 21.0}
+{"ts": "2026-12-06T12:07:31", "level": "INFO", "event": "speech_event", "t": 3152.05, "kind": "keyword", "weight": 0.6, "text": "shit"}
+{"ts": "2026-12-06T12:07:31", "level": "INFO", "event": "speech_event", "t": 3149.75, "kind": "qa_punchline", "weight": 1.0, "text": "I'm staying outside. It's cold as shit."}
+{"ts": "2026-12-06T12:07:34", "level": "INFO", "event": "status", "t_s": 3152, "state": "IDLE", "msg_rate": 2.1, "chat_z": -0.34, "clips_seen": 0, "audio_z": 0.78, "lag_est_s": 21.0, "moments": 11}
+{"ts": "2026-12-06T12:07:40", "level": "INFO", "event": "notice", "kind": "subs", "count": 1}
+{"ts": "2026-12-06T12:07:58", "level": "INFO", "event": "notice", "kind": "subs", "count": 1}
+{"ts": "2026-12-06T12:08:05", "level": "INFO", "event": "status", "t_s": 3183, "state": "IDLE", "msg_rate": 1.5, "chat_z": -0.84, "clips_seen": 0, "audio_z": 1.26, "lag_est_s": 21.0, "moments": 11}
+{"ts": "2026-12-06T12:08:09", "level": "INFO", "event": "speech_event", "t": 3188.65, "kind": "sentiment_swing", "weight": 0.6, "text": "+0.4->-0.6"}
+{"ts": "2026-12-06T12:08:16", "level": "INFO", "event": "notice", "kind": "subs", "count": 1}
+{"ts": "2026-12-06T12:08:23", "level": "INFO", "event": "speech_event", "t": 3202.87, "kind": "sentiment_swing", "weight": 0.6, "text": "-0.6->+0.7"}
+{"ts": "2026-12-06T12:08:32", "level": "INFO", "event": "lag_estimate", "best_lag_s": 25, "corr": 0.196, "smoothed_s": 22.2}
+{"ts": "2026-12-06T12:08:35", "level": "INFO", "event": "status", "t_s": 3213, "state": "IDLE", "msg_rate": 5.2, "chat_z": 2.02, "clips_seen": 0, "audio_z": -1.06, "lag_est_s": 22.2, "moments": 11}
+{"ts": "2026-12-06T12:08:40", "level": "WARNING", "event": "transcriber_slow", "proc_s": 7.4, "block_s": 8.5, "hint": "use model tiny.en or compute_type int8"}
+{"ts": "2026-12-06T12:08:41", "level": "INFO", "event": "speech_event", "t": 3214.57, "kind": "sentiment_swing", "weight": 0.6, "text": "+0.6->-0.4"}
+{"ts": "2026-12-06T12:08:52", "level": "INFO", "event": "notice", "kind": "subs", "count": 1}
+{"ts": "2026-12-06T12:09:05", "level": "INFO", "event": "status", "t_s": 3243, "state": "IDLE", "msg_rate": 3.2, "chat_z": 0.34, "clips_seen": 0, "audio_z": 1.04, "lag_est_s": 22.2, "moments": 11}
+{"ts": "2026-12-06T12:09:22", "level": "INFO", "event": "event_start", "t_s": 3260.0, "primary_z": 3.37}
+{"ts": "2026-12-06T12:09:33", "level": "INFO", "event": "lag_estimate", "best_lag_s": 25, "corr": 0.2, "smoothed_s": 23.0}
+{"ts": "2026-12-06T12:09:36", "level": "INFO", "event": "status", "t_s": 3274, "state": "ACTIVE", "msg_rate": 3.6, "chat_z": 0.55, "clips_seen": 0, "audio_z": 0.09, "lag_est_s": 23.0, "moments": 11}
+{"ts": "2026-12-06T12:09:38", "level": "INFO", "event": "moment_flagged", "score": 0.353, "n_signals": 3, "maxz": {"msg_rate": 3.37, "emote_density": 3.42, "chatter_rate": 2.77, "repeat_ratio": 1.66, "caps_ratio": 0.73}, "thresholds": {"score": 0.3, "min_signals": 2, "secondary_z": 2.0}, "trigger_time_s": 3247.5}
+{"ts": "2026-12-06T12:09:38", "level": "INFO", "event": "moment_final", "trigger_time_s": 3230.46, "score": 0.35, "chat_score": 0.35, "bonuses": {}, "audio_lead": null}
+{"ts": "2026-12-06T12:09:41", "level": "INFO", "event": "speech_event", "t": 3279.61, "kind": "keyword", "weight": 0.6, "text": "shit"}
+{"ts": "2026-12-06T12:09:54", "level": "INFO", "event": "notice", "kind": "subs", "count": 1}
+{"ts": "2026-12-06T12:10:05", "level": "INFO", "event": "speech_event", "t": 3302.6, "kind": "keyword", "weight": 0.6, "text": "damn"}
+{"ts": "2026-12-06T12:10:05", "level": "INFO", "event": "speech_event", "t": 3302.96, "kind": "keyword", "weight": 0.4, "text": "bro"}
+{"ts": "2026-12-06T12:10:07", "level": "INFO", "event": "status", "t_s": 3305, "state": "IDLE", "msg_rate": 3.9, "chat_z": 0.56, "clips_seen": 0, "audio_z": 0.4, "lag_est_s": 23.0, "moments": 12}
+{"ts": "2026-12-06T12:10:14", "level": "INFO", "event": "notice", "kind": "subs", "count": 1}
+{"ts": "2026-12-06T12:10:16", "level": "WARNING", "event": "transcriber_slow", "proc_s": 8.0, "block_s": 8.5, "hint": "use model tiny.en or compute_type int8"}
+{"ts": "2026-12-06T12:10:34", "level": "INFO", "event": "lag_estimate", "best_lag_s": 25, "corr": 0.254, "smoothed_s": 23.6}
+{"ts": "2026-12-06T12:10:37", "level": "INFO", "event": "status", "t_s": 3335, "state": "IDLE", "msg_rate": 1.3, "chat_z": -0.96, "clips_seen": 0, "audio_z": -0.01, "lag_est_s": 23.6, "moments": 12}
+{"ts": "2026-12-06T12:10:38", "level": "INFO", "event": "stopped_by_user"}
